@@ -1,0 +1,25 @@
+{
+  "version": "0.4.25",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU5LQmc2Ym50bFhqUDlibHNBZXZITzRVVWsvMDBuRzJVdCtVM0Q1N0t3SlJqMHhnRkZMT09TV21HK0hqcDJHNjRxaUtVOVJUSVFMeXl1ZzQyZjFDMVFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxNzUyCWZpbGU6SGFuYWZ1YnVraS0wLjQuMjUtbWFjb3MtYWFyY2g2NC5hcHAudGFyLmd6CmJpWjV3bmd3UUpoM1ZlanJIdVVqZlJpWmtIUmJBcmR2bUF5Nk9CanZLNWMzL2ZQSEdHUWFQbG14SDE5ZUo2Q3Z4NFJadnp0MHl1ZkwwTmJtalRQV0FnPT0K",
+      "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Fmacos%2Faarch64%2FHanafubuki-0.4.25-macos-aarch64.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUJ3T1dqNEh2MWRXdEp1VUx3TnMrV2RKRVl3ak5OcU1yU3ovQkxxaVQ1Q3hRVmJ4RDB4aTBDTjB4UGpqcm9FZFZXS3pVbFhmWnpCMTNjNURud2tSZ3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxNzUzCWZpbGU6SGFuYWZ1YnVraS0wLjQuMjUtbWFjb3MteDg2XzY0LmFwcC50YXIuZ3oKZjdUZURDK1YzZnUwSjBlUTZXSzRURGVMM2lHL01ySHczb245SjdKaHhiQzR0Y0JJVlU1by9PUXdzYktEYnIweGp3SGdSdlZPUU1ibVljSTEyanRBQXc9PQo=",
+      "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Fmacos%2Fx86_64%2FHanafubuki-0.4.25-macos-x86_64.app.tar.gz"
+    },
+    "linux-aarch64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUQzenhpTSttZWdDU20zWUs4L2E2T1FhTVlheWpTdWpPWnlpT01PTmd2c2lrSW1IWkFnZ0wyS3d6dnQ3TGdqN2VPRmoyZW9xT3ZhMEhzSWpXcDY1L1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxNzUyCWZpbGU6SGFuYWZ1YnVraS0wLjQuMjUtbGludXgtYWFyY2g2NC5BcHBJbWFnZQpLVjI5bEc1cEJmdWVaaC9CVk1ESHVmSVdyTGYvZjgzRStyZVdJczhFRStid1hFeUJEYUx6eEpRczQ2RFRPZnA2NTRES3JKc1VRalo3YzJJUHRWQWZCdz09Cg==",
+      "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Flinux%2Faarch64%2FHanafubuki-0.4.25-linux-aarch64.AppImage"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUNlZlhCN0ZIaWpJczdGakRKMVpmQVQ2T3BhcDNuVHlITklMZks1VmtiY3VMeGNzdGJWYmM2eHJQTWhEYUR1cTUyQTRvRFN4b0Q1S1RrT2dPeGxhVWdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxNzU0CWZpbGU6SGFuYWZ1YnVraS0wLjQuMjUtbGludXgteDg2XzY0LkFwcEltYWdlCkR2RGVIbXQxcFBnelJ1VGh6Yk9NbEMwYS9PUkhaY253dU1CeXIzb0xvdFc3RDc0Wk81elpBY3pkcC85c2luNE5ybjJxUkZXMlgwcEdiMUNGYXMvK0J3PT0K",
+      "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Flinux%2Fx86_64%2FHanafubuki-0.4.25-linux-x86_64.AppImage"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUkzb3pUcFd3Sm92NlUwUTMxNzFCSDNEaFNwQ1k5dytaY1BQanMzSWI1RndBZVZCNEIwTmd5aElRN0M1b2RrUHpXV0o3Tm5FbStkSGxUVDI1SVo0SXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTQxNzUzCWZpbGU6SGFuYWZ1YnVraS0wLjQuMjUtd2luZG93cy14ODZfNjQtc2V0dXAuZXhlCm9wM0ZVV3RmV0xVUVhkclBsbWIreVR2NjJIa25zZFFWbGt4OWNPQmFRZHF3WkZrWW5iZXBsckNWS2pyTWpkS3k0Q2tQdmpoZmtBeUlWVGdrK3lHVkRBPT0K",
+      "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Fwindows%2Fx86_64%2FHanafubuki-0.4.25-windows-x86_64-setup.exe"
+    }
+  }
+}

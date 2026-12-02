@@ -20,6 +20,9 @@ exclude = [
     "/.github",
     "/about.toml",
     "/about.hbs",
+    # The Python CLI under `python/` is a separate package with its own pyproject.toml and is not
+    # part of the crate: without this it would be uploaded to crates.io as dead weight.
+    "/python",
     "/THIRD-PARTY-LICENSES.txt",
     "/clippy.log",
 ]

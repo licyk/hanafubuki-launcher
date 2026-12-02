@@ -1,0 +1,109 @@
+[build-system]
+# 77 is the first version that writes `license = "<SPDX>"` as a License-Expression instead of
+# the deprecated `project.license` table.
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hanafubuki"
+description = "Hanafubuki 桌面版 / 便携版下载与管理 CLI 工具（仅使用 Python 标准库）"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0"
+license-files = ["LICENSE"]
+authors = [{ name = "licyk" }]
+dynamic = ["version"]
+keywords = ["hanafubuki", "downloader", "cli", "tauri"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "Operating System :: Microsoft :: Windows",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+# The checks the repository's Python workflow runs (`.github/workflows/python.yml`). A dependency
+# group, not an optional dependency: these are local tools and are not published with the package.
+# `uv sync` installs the `dev` group by default.
+[dependency-groups]
+dev = [
+    "build>=1.0",
+    "twine>=6.0",
+    "pytest>=9.0",
+    "ruff>=0.16",
+    "ty>=0.0.110",
+]
+
+[project.urls]
+Homepage = "https://github.com/licyk/Hanafubuki-dev"
+
+[project.scripts]
+hanafubuki = "hanafubuki.cli:entry_point"
+
+[tool.setuptools.dynamic]
+version = { attr = "hanafubuki.version.VERSION" }
+
+[tool.setuptools.packages.find]
+include = ["hanafubuki*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+# The scope of each check lives here, so no check takes a path: `pytest` reads testpaths, `ty`
+# reads tool.ty.src, and `ruff` with no path checks the project it finds this file in.
+[tool.ruff]
+line-length = 200
+indent-width = 4
+src = ["hanafubuki", "tests"]
+exclude = [".git", "__pycache__", "build", "dist", ".venv"]
+
+[tool.ruff.lint]
+select = [
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "F",    # pyflakes
+    "I",    # isort
+    "B",    # flake8-bugbear
+    "UP",   # pyupgrade
+    "SIM",  # flake8-simplify
+    "C4",   # flake8-comprehensions
+    "PIE",  # flake8-pie
+    "RET",  # flake8-return
+    "RUF",  # ruff-specific
+]
+ignore = [
+    "E402",   # 允许在函数内延迟导入 (如 winreg 仅 Windows 可用)
+    "RUF012", # 类属性 Mutable default: 项目使用 ClassVar 风格的模块级常量
+    "RUF001", # 中文全角标点被误判为歧义 unicode
+    "RUF002",
+    "RUF003",
+    "SIM108", # 保留显式 if/else 以提高可读性
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["B011"]  # 测试中允许 assert False 风格
+
+[tool.ruff.lint.isort]
+known-first-party = ["hanafubuki"]
+
+[tool.ruff.format]
+quote-style = "double"
+skip-magic-trailing-comma = false
+
+[tool.ty.environment]
+python-version = "3.10"
+python-platform = "all"
+
+[tool.ty.terminal]
+output-format = "concise"
+
+[tool.ty.src]
+include = ["hanafubuki", "tests"]

@@ -1,0 +1,872 @@
+{
+  "versions": [
+    {
+      "version": "0.1.28",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUkzUFE1UjZYTU9BNG9DUXdCdEM1NHZ3d2Z1SUpGTkNWa3BDbE1WNG5TNGdDMDkrTU9GdkRjZUlnSXUyQXk4ZGFxMkdqSVQ4VFcweTNMcWJRVDU1RUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzQwMzY2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpUTWF5WVkrV3BRckJWQkFpK0Qrb09OdDU1UmwvOFlkeFI0alZUVmJsNU1Bb2NGaDNCR29pc0NQemcvazh2d3lTODJrUlZ3eW9zT21kaDRXMEh5WU9Edz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.28%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUt2aHRCQXpLMmpOQytxNUhPOXVnVFQrYklPcmNmc1hiWjNsVEE3NGpkY1FTbUx2S3lUOThVeXMyMVNpSVNhSll3Vk1hRG8wWmtzTitWOG5Sd21KcVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzQwMzY3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6ClJqOUs2N3FQNHBNZ0Vmbjl5ZHQraVdNYWdkeU8vb2NwZ3J4RjMzYkh2RDQ1dFVCQ0xhR2xTMlN3SmlISnZZdk4xbXNYRXhjY1QxbGNOZ0RJWFhIMENnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.28%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUJlbkpMR0RnNmNTbThTWW8wQ3NpOFFlSG14TC9MUXZJVGp0N081YjJrc25IcnlIeCtacXRWaEY3K2xjd0tIeVFseUpoZTlGNjJlMUpVd3MvU0ZyNlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzQwMzY2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpqa1hQd1ZSS2k4NlBEM09yOUttVHpwR2JwUTBvL2ZERSsxMC9GTEpuUUZGUlhNVXphb3AwcEozV0NuN0I0cHBtc0NldWZtdjhyVXNDK2FQQVNZdjVCQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.28%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUQvSWFJUC9QaWNyZTZsNDA3SjlqTnNWdjJHdnpmM1VXN2dzVmZ6YWIyUlYyQWVEUlFkQVMzR1ZqNTlMM3hEOGc3ZzJLbUk0eVc5anI2Nit3ZEtrMlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzQwMzY2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CjNKaFY3UVhwa0hVOEprcHM5akN4a290VUU2U3lRRXIrTTNXbWlKcHFFenJpbHJMdkJUMmoxeDhoN01DQ1hmVUJkbFZlL3JWakEvQXVIaGRlSFBBWURBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.28%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU5UbEFCand6eFJBSGZueE1FeGZ6QWpNa1VTOU1wZFpBd1U2cktNNWIvaW5wbENIQWc0cnZMM0s5bDErY2NmZHpZTHczTmdSSEhxdlRkcitJMXZTNnc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzQwMzY3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKeTc4Z2hML29YZHZvaXRVdVNpSCtWeVdjNWt2SmtmMFVHM1pwSDVtZjVtYzRnNVJFMmNrRWtwWlRQY1didWNzNy9hY2dkVXRuYldWZURFR0ZQUEd1Q0E9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.28%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.27",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUpVNGRmVkt2N1htNm1vQmNsKy9WOVpWTm91K3NrMndKK1FLUTlnMFJnWlQ0dWN5RjBpY0lSK2g4VmNhUUNUazhubWF0ODZGTW5aUnROMlRRMmZER0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjA3MTMzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5nego0NTk0Y0JWZ2N5K3k0MnJuYmlTYm5DdVZIQWxZK1V2Qjc1WjF4bWozUlBGUGR3R0ZrMndxWWNnUkc4QnhLUzRjdjRBUS9hSEN4NlVROFN1UVFjQmRCdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.27%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU0zdDdSMm9URkIyNGhSRy9wbEtkNm9KTGdFM2N1Vk01dmI3aGRVeEdDRHJhODI2enh4ZHdHdnNYNStJdGR2SnpZUGQyTldGSFdiSEJGRE01QTE2bkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjA3MTMzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CmpPcVJQTXNIV3RFNjF2VVFHU1k0TjhoYTJCZ1FHUzZPTEh0dElRblRwTlpqTXpnTzg0UW03Uk5vRWVraEw1Z1ZnZ3FCaWZLeVpKT291WnFndWVEcEJBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.27%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUZaczZwTTZpaDIyYnVESTJHQ0FxR1puZzhRM1V2L2NxQkFwdFJieFBuOHl3MHlRNmFCMXllQzk3SHQ3SHNxaDU1aGJlMjEzNWlFNjlmNjQxUDhiaXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjA3MTMyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpvVCtxRWd5UEQ1SCt6a0V5cEhiVUt2RUV5SEthcnB4clJPUDlCNDRwYVB4TGptR1J4NndrSFJtejZscmtzUVZnaGYySXMzdVlvUFhrUS9pSVd6cWJCUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.27%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU54UVltTXFZckdkeEcrVGNjTjJ2ODNDSTZMczg2YWdMTFUyYURRWCtWT1ZpR2FnWDYxU0ZwSit5R2N4ZzRVck9sR0xqSEFkbEdGZllNaHp3QnhDelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjA3MTMzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CllLM1Z5aDkwSDZFYm4waDlOOGU0T0dpVlV4bmxmclRwVVpjNnRtYlJ1Q1JPaEpXZFVmZVllcy9wbENUL1JTT2QySlVzaHpwbGZhTExwTFpZa3pHZURnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.27%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUhLSUVxcWpHMDcxTWNocmlBdGt3YU5OeEZHa2N6RlVndXpjcWZjREVrNkU0L0N0UXpndkVwSzRTQllmM2g3bWNPUWhDVVlFT1o4dVJaNUJWdCtUZmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NjA3MTMzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKVzRpTytReHBFeUpURmpvMi8yVmMvWmtUSVBrV2NNQXRHYUI3bnpJUEhnYUV3T1UyTURIRzF2Wlp3cGJDK2tCNGxlaUs2WEp4ekVjSTlldDI2MEtsQ3c9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.27%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.26",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUl0NnBTYmJBY3k5dU9hNmc1aVpJS0hBY2VNc2x0aWFyeVl5akh3UlFSSUxEczFnRkY2cjJkdVlEZVZUQkdQUVNVSlhxeVp6ZmV0OHVjODJRZXhFbndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTczOTU0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negptRWh1RVQ3RS9vRHU4QW5VTXJWQysydndwVnZFNVVLVkowVWZ0TlJIY2hDbmNFd0pGWHg0WStUZGFkQXlBOWhnME00Z0ZBSm9PQmYzSEpBTERHK1NEUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.26%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUNNclhteU5EUEVpWXFjRFlnQXYvSUQrb2I4Ukg0UDlrZ1dmb1RKZC9YSFFST2JEZ3Z5OWxvMDRDVThwVFlFeXBwdDdPZXZLSmlnK3VEYkNURUVwZFEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTczOTU1CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CktVL080U2g0WExQdzB4UE9oRVVLSDkzT0N0ZHNjWlEwbS9ucWFlNEFCVTF3NW5yV1dRZ0EwK1ZnWW5ybVNQUTVNbVlJSk51WkhsZHYrTTNscHpwQkJ3PT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.26%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9WL1pZRE5kbkpORkl6NWwvbGRZWE10VG9RZHlWTEd1cVd3WEMybGJiOElTZnJEcDhzWXIrUXNMUVh2QjRzUmlaZU5jcXlXek5Tc3dCOExVdXh5VEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTczOTU0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpIaHMyYVJKQUdtR3FYdXVmblN6MHlmRWtFM3ZSUSszcFFUck5WWXVrV2RYUERDVk5SRFpGaVpHUXBIbXI2VGFKMTZvblE0a0U1RHY1eVd6WkoyajhCQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.26%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUtUVm00cFgybGltdDBUMXRWTjJPZ25jSG1yVFRqNnZ2NUorVHFGcTZReS8ySmE4ZE1OLy9keEY1dk5hVlN3R0JQYWFWbDF5TFkwL2xPT3F5K1hpS2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTczOTU0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CmNocExUYUpua2NuUTVPbENOemlNd3pZUnJMNkxHd2R3ZUZrcGw0Nk1heG1BZXZjL1JESUk1T3FiRGl5M2JjOVQwVllsa3lJRFI0b045UzRkd3I1a0RnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.26%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU95QTUyblU4Z1VmcWREUlhQTzQ0UkxlbUlmY3pWbkJKczg2OVZkZ1BKSmhKd1FEK0dFSUJrUmZjelRHYWVmWjNyTXc5elZtbTQzdDJKTkwweitnK2d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTczOTU1CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKeGFSN01WQUVMWCtBNnNhcUc4d3UzeHlBOFVZQmJsd2FYQmFHWUdSaW9LRVh5eDhXdjFYbURxeG1YbllpUU1MeUVTc1c4TnArNG11RjVNTWFrVldCQ1E9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.26%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.25",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUptMndUMTYxVVJrMVUxRDI3NUNzZ1I3VXlvTTN4VHk4UVJnRnAzMEljbUhoNnZkWnp3TjR1NVZzZ2dUYko4VEM2UjFNcDNpQmZVcXpjUDZDY21yOUFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTM1ODk1CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpQaHdnQXhPNTgrY2piamhPekNSZnBpb3RLQUZ1TmJ4d3A5SUVERnRCd1ZpR2pySXhFTkdLWllHdGEyT3dydlZ4cG1BRUZaNUI2WThzeGlCRUtieVhBUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.25%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUV6dHdldUx4bklkNVkxWlkrUGc1dTJqOEVyVlFXTmVCRjZKMjNGWU53MjlZZU12V0xRTDJobkNHYjBsa21hYVhKdldYS2ZZSjRabUNDRlA3UmlhM2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTM1ODk1CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6ClFuUlVON3FXY2gzTWdkL3RWSkpVdnM3NWhDNmN2d2V3WjlCTlJTZ0dKVEt1SmRhL0hxRHRvWjhYZ3VCdlppY0Q5cWtDYkU1Z0tLRHB4K25ua3QxaEJBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.25%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUVIdS9vaTJ3K1lwbHUzVXZUUHFROFlzbWtYbG1wbWt4NUdiVHN1VEt3TVFrUVdhR0xZS0JmaERkeTFLWXpXRVJJNEZUZ3pKWGU4aUZVM055eE52SEFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTM1ODk0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5nego3RFR0NUhGRnpRcDlnbzRkOXJIdWx3NmpuZTZobTRIazN3c040a3ZEbnNGbXRTTXU5dUFqUFo3ZFpSYXVYaFVYS0hNb1lPNzFtVjFDNHlHM0UxcEVBdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.25%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUd6QlluRmkvbXFlNldWWUJUeDBFaTd3cEpGL2dGT1ZDaFpGRnRZRk1KbjNWL0Q2cWxtRjcvaG9jU1owZXVaWHlDaCtGcnQ4cVB6c0tmUERrbFJVQmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTM1ODk1CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CnlXRUNKdkRiMWp2bmlWbG5obUxNZm53Y3RBVUh4Zis1UTE4YUM0dm1mRzdTM25tdEh0NlpCVC80d3VRZit3UVF2aGtoVjhlczUrOXpqOGdicDdEekN3PT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.25%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUc5T2lndWVQKzh5WTRxbEVvN2kzdnp2V2lCWVI5NVNXYWVEdkNQUEUwRjBIOEp4V1NWaHQwV0lTZXNUdXdKSjFnbWZWeDFhZ2NQNUR4VTd3cVhlU0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NTM1ODk1CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKSFRoeVhJNG9NS0VVSy9IRXQvTGxSUlBzbzhMVXBNZEFXMjd2anhldGpPZVpkQjhHNnBqNGJZRHRzZXh1VjIxajFUODYyRDhqdG91dGpvUjNjYTRoQVE9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.25%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.24",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUNyRmFiNjBVN0dSVTJxUWNYbFRhcGN4d3pSMGprQ2JNdkgzMFJlSFNSdUR4UmVVeUt4cUVmZjI5MzU3a0xkc0h4anFDNUVVc0dlbHNKV2FOaXlFelF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzMjEzMTg4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpER0R2MHp6bzY0SnNJdllEYVp2UjM4UTRTbzZkZHdNY2gwWjhvUTY1alFHOXNvZWNJbG85NWQ5Nll3R3lxODM0czRSVnJ5cWt2L1QxUkNtUW9GQjJDUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.24%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUVSdmJBaWlWdUJhTWJmVTZhcEwxNWRuL3p2R1BBVmZZL1ZqeUppeXZ4UThwOER2cGNObC9HUFgvRVQrOVMrbGpCQ29ETzRKeFBDMjBGbVFpN1A3YUFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzMjEzMTg5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CmUvMmV0eUJBODlCY0RnUWczNGpOZkFHcVhkTmdWN3hBMEFHWnFKN3JCaFd5aDhyZXczYmtxNkpHbE95bEdkd3BieHBWVkxnOWJ5ZGVNNTRZRVRRQUJnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.24%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUUwV3crdHczVVFGVFYrdnRQZytvck54SWs2QmtCSlh5VDI2Ujh1ZGpUb25VaE5JcU5mV3NwaithS1NzZkxwU3VwM0lzUVlyeGtEZkd6V1BQU1g5RXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzMjEzMTg4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negoxbTFLZzdabmNlTDloK0hma3FxcWVnUGNvbUphOW1OSDloazN6WndyL2Z4SzBWQmRhZmpZK2tSYVJQRjYyeFFEd1o3SFNlNXdlbG5wcTVmdlJXK1FEZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.24%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUkySHVRZ0w4N3IwbHU2bkxNSjVtQ3AyQkVpdDBkYXY0NFNYWjA4b2NnaWNQaWtLcVg1elZMQnZCZ0ZXc2lhQWExOUs5eWovbVJLK2RDblgyT09MbHdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzMjEzMTg5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6Cmt3WEgzUDR5SytJb1laWERzS3R2VDZ2dWpFcmlKWDVySmlsOW0vcFdteDJGUnhtTjkrcXErT0NPUEY4bk1FZGsrazY0S0JVc1Zaa0FnZHZPcm9pVkJRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.24%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNVBGTEV6Yjc2cXZwTHJMZzFBZFJ1eDdWS0x1UGZ5MEh6dEV3Z1I4eXBNcFJ6bmFIN01XeW5BeHE4SFBFT3Q1VUxtMUxNZ1FaS1hXZ0pJRWVYRXNqc2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzMjEzMTg5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKWXBPUkJjeGNITEtObWgzN3Rkai9LaXp0QUo1RnBUcTNkKzg3RmFvaExqRXBWNFUxSnYzellYTnVEdWgraEVFYUtYVjVsUUQvTjM2Y01sb0JtRmkwRHc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.24%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.23",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNVB4VldDR01lSzI2bWVJZGFKbXBna2JnRGtKUTlPNWNNVUl0UENRVzVWWk91NnRoQXVaZUZYc1RmSWt6cVFqK0xyYnp3dDRwYkhxd1JuRnYxZkJMTGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTIyMDk4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpJd1ZBQm9iT3EzLzlzUExKUmtQNnhVK0NNcU5JVnc3SEQ0UzBsYXRUWHlYQmpudW90K1F2M3h2a1NxamhmcTNFdHJpRTV6dlZqek90cFpLZ3Bqc0hCQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.23%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUUrNlJjTVQ1V2hKZGQ0QWJhZXMxTlljSmVxQTZMdXRZUnhaY1BFVUVONFlrbTM4bXVqUHJVSU9rZGQ0d3NHb2piOUhwamhrc3RJY3EyR0tKRkEwMlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTIyMDk4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CnFiTjlQdUErSW9aUkFRT0dDTUJIWUdjQmlpRGIyRHJHRTRVUTFTYWp3ZXAzOU9GbWtHbW5aWW81SGVzMjYwNEV0NUhWYk5qRmVsM1FGcmhjdXloaUNnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.23%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU4xTlpSWW4wU05SSy9CMDREemFVSmg2Nk9hWStyTEcrUFo2SmNSWFZScEpnc1AzTmhVdVdDQUw0V0VMR3UrT0s4bnROaHNHdVUzejFXQzF2T0laekE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTIyMDk3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpaUnZoc2RwR0E4Y1RBU1ZmM25OU0Vna1hhblhkUmFwTUJtc3RyVGZRRnFHeG5sblRUS08rSStEWUVDWEU3THhNQVVCTWJheFJSTEwyRnA5QUxtSktDZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.23%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUUxNFRpb2ZxQmsvbzRWNFQvNmhrRU04ZjUrL2M5UkE0N0Nvd3BhVkQ5a004VDl5R3Y2T0wyVnFEVnVYODhqWklTUmVUMENhNzFiM3M3a2lyM1UrT0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTIyMDk4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6Clg5UjhXSENWeVAxWXZTUWNneHZEWDJOUmllYVdjTFRpZ2dIMmM2MXYrL1FmallDcEN4U1lOTEhxTkFlcmFiQTllN2lmWnNqUXI4aU1WT0xxZWFYOUFRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.23%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUNMdGpwbS8xeFNYcGdsK3pWeWI0VlNOcEFPMlYzeWtvbmVrNERFeDhwYkdHSnJhQnB0WnNuazFaT1R1bk1NY28wbzF0c0JHL3BPcFNGZzlxSVhBaXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyOTIyMDk4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKQnJ6N2V0UFJEa0I0TWtRT3NrVk0rVUlkbXpzcUtEcXhEeVMwL2NQS2hreEdHUzFDOHpXRlI5WDFYWmFXVkN5RUZVWUFldjhQN3JDcDF5OGdYS0tyQ1E9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.23%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.22",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUxYaEtOUURVR2M2Q0ozTDI2WHh5S1NMSittdm8zOXFtS001K1BwbkJFVEtJamYxdlV3ZFlkRXQxTVhTMVYxRmpMZzRWWGlIUnd6dkI2b0JaUTF0RXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMzgzMjAyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpwNUxzc2gxVEFsVUlMVUgvT2Z4ODVhc3BlU3VWOXJtUjV1bkFHQXo2SGRUOTQxRXAzVFlaV3dqSFVyOG9Ddnd4RkVrdjJWVzB2RUY4TXQ0dnJxd09Ddz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.22%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUw2cWdHZlhPbDJBSk85Vmk3NDFTSy9yMW1VTzdVaGZBMUdEQm9tRWNIdEVpTVdBMHR5MCtRc0VCWjRxZUlIZmwzMDVUVE1DdTFkaE0wcXNVZHkzSHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMzgzMjAzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6ClRHRVVsV25MUlU1TGFsbWQzZGFLakpOVEFJaHNocUhwLytMaC9YeWY5WmQyTVNLbUdhVnkveW9mTU50bmRJN29oM2QvQ25LUFR1cDZ6T2pmMktDakFRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.22%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU1hNEs0cDlHUHVVWG5MZllqSXhLOFFDUU5ZWGxsTXdLRFVDWEJjVDdjd0VOZm1WNldLZUR0dHQ4L1lYMUhqakJLaUoxWHBJeklDZGZlWTFud0lnNkFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMzgzMjAyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpERmVOUStjZ3hHZnlrNllJODZhM1I5RVVsNmMvTFlkUlI3TzBPQ05EUGJhYTBxbWZ3Z0xDUjhQdXozUHEzaDZZeXQrWldZOEZxc29CRWRFRkZHay9Edz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.22%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUFKQTN4QTcxc3ZOWUxUTlVIblpMSm1tSnZlSnVuaUpscnE2SVlQN0hwS3RaeUgyNFhGSHJNOTZ0cDBZQzdqN294dTdZRU1ja1JCSGxsV3NIbDNKTWdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMzgzMjAyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CmxuaUc5L3lRazF5N0JsNjNxWEE0MUtmamZlTDlzNFdLK0V6eklSdVprN1c4aDJhbHNFamNYZVp5RDYwWWdoQmkxMlM1d1l3VHlMRm1VM2NIWEpEbkJnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.22%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUVyTldYb0V2U0I4Y2ZZelVFTmVSL08vWVI0RU9LMjV1N2ZKeSs2MHQxUm42QTBxTjBCT1F2Zm5WRit4U1dYenp5ZyswUGVQQlBkMUh2eEhhUTlheXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMzgzMjAzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKUnhYSkV2M0Jobjh5K1pJdXdJNTRXSUpkWDhjai9ZbHI5M3NYMHhneDBpZG5lcU4yWk9oZkNJWHpzQXRVeHk1WEgvV0h0VXRPcW9tVnFaOTNLcHlJQ2c9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.22%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.21",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUEwRUhDOFNsRXozWGdLbHFXRWVFVmxFbFhNZWU1S1MxWndnQzdaSTgxRlBBckMxa0luUEtqWmhzZGdEbjdEVEZ0V2t6S3JXZmsrcy9rN0VuRDhWMXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTMyMDAzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpMVThmZERybExyeHAyV0EzQ29HbU1LQUNqS0pLdEY1UGIyT1drV0VwZkRnSnJQbzJvNkVlbW9INEFPeWJ2eVhjTjBjVTJXcFE4aVJJNWxvWDhEWjhDdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.21%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUNQMG5XZ1lDSmFLRS9Vc2tFdk5ZVitHWVJUUm41L2pYR0haL0lxYlM2Sld5SzErTnNNZVZOWHV5dGF5NXd2MzVHRFo1ZkpaN25hN0E3U0lmSHZQakFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTMyMDA0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CkIzQjAzNmxiWHY2K3hsUm9VZ2lxeFpFSlBpc3VPMlVxRVNQeVFocmplUDVzYVYvSG14WFJiYXQ0c2NsNGthajNlNUp2cFpwU0EzdVA2VHlDL1R0Z0JnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.21%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUdFU252bHltelQyVkFQRVNSb29lMTQrak04dDFFS0c0V014dklKRzlGZ25kK3M1ZXhmNW02SEJ3VjNqZ2ZtL0lsS1E2OTdIaHVDcEJvaGtMWGpJdlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTMyMDAzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpLbCtzWVJ5TnFoeHhJNVJXOVFUN3hJdXVSS1lzOHB4bU85Y1A5a2w1TGhoNEVBcE5kM1M1bUhKeFBxVW83ZUtaWkNTdzlhYnZrZ0pmQ0h5N0VpYkFBQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.21%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUFyWldNSkFueitNbXJITG1oR21teisxeWI2akh0blFiUjF6dEVYYmVEdC9mM2pLS0RxeksrRkEzWGFnNmlmcXJ4M0ZKeldURUdiUWJWb1FmUC9oSVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTMyMDAzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6ClFMVnRjOGd1cmFkZmRtK3U3cWJCY0psaEt1V1NQZVFLS212NVhUUzdzZXlKRVdzU3pUcXZLcUhaT2hkaFJNeW1XY29pVngyMU1iVGlEMDFpZmV0d0NRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.21%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUdnVzlJSjcxVWVCRmFEZ0tnQkcxTk83eWh2VWhOVVgrNGp2Qy9wbTBuWHlyQmZ3QVZxcXgvRGJzR2ZSQnBvUmpaMjR1RTh0YzNwM0ZuWDhMcHJOT0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTMyMDAzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKQUFXejZaYURzWUpGY3BKSDZiNzczcllLaTFialhvOHhhcUhGRzRzNFdXUXduM3phc2F0RXVlQ0E5Umk1Z1dJSEh5OUVhMTVTcWQxMHFhUjhtZ28vQXc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.21%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.20",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUYwZ0hKNTkyQ3YxSXZkQWtVb3YralV1VnhlUzRJN2RHcDhBZUVsTkl5VXExTjQ4ZVlkTnE0MmpRYjVCalRBckZ5ZHpveENCSGcvcStwNjhrU2ppTFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTE5OTk5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpHek04cVJUcHRtQitMZnoxSTZyYzZldmZVZTY0NUxyaDRnZExBYm1veklsblFLRjcrRUJlMlpQRTNOZUwwZHFKS2RDelRXYWx4SmlQQnljTU5GQXBCdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.20%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUZLNGRaQklXVm5JbkNmUEg4Wnd4elk2T3JaTERoSE5TdXIvenNOR3krM1VNdUJuRmhCYklqNGsrVVNLZUZEOG9uTDNYbklBb05ZYWlpQlkrOEdWbGdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTE5OTk5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6Cm5jSzhVa2ZrRkdvUm5wUTBkdDNVZ1ZmVkkzclB4eEswSU5LQzJVSmZHNktBelJ4VjRvMm1qVHhuRkQxR25IN3k0QmRIdTE5R0FTenR6WHhCNmxnQ0NBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.20%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUM2NU5NV1FCZ0pBNkpOTk00cmhIOEY0MXpUQTdHNEVPcW5kT1BuL1hxTWdYWmk2WEsxQmFpbjRyQ3VQZm8rMUNnU1BuNVVxeml2TWhDVEU0R3Z0L0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTE5OTk5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpQYU0yRitTMHdUZ1JrWnptOG91cVl0WWVJYit1OWpiTk9xS0UyRTJ6cFJJbXI0WlFVcyt1M0lIZVp4YmwveWt5em9TcXkyTElJK0thU2hFcGZBVTFBUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.20%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9LTHg1TmsyVk5jZGF6bFBZaDFHcVhLTHdzZ3UxTkxjUlN0djhkcjdCRVBlV3ZFcFRaazRPTGFkQWZvY0pDeGJJdVRSUXhmQzliZ1YxUmxuMFZQZkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTE5OTk5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CmNDWUpxRldXa21sVkk3ZmNDd2xJYjNwK0tFZnVHZXM2cERyVk9Bb0lOeWJONHNNYlhrSDZMQTVlTmpQckZLcVlsZmFnanpvYnNtVU8yV0xLbVpiRkRnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.20%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9zcWh5eDU2cG9jL09nTGJGTzVZWHExK2hZQWdXOUIvOGo0dmVGNGpvWDRpUFF1dHZVYTFVbGllNlAvVjQ0bU1NSGxiZFR5V2VqcWJsejlFRWhhQlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyMTE5OTk5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKdm5EQmxNZzhYY2s2a1Njd2RhU0ZEMmM4cU5MY3VNUlVmeU5qOHBCdUpEdzhMTXA0ZHBEcUpwL0plQXByUlpCcDJwR212QzVxc05qUy9EMmU4VGwvQ0E9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.20%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.19",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUJQKzB0U28zdnhmMTZkMzgwRjNZTUEyRWdZdGFuaXgzN3loQlpVOU0rTTBpeG1aMVFRcktBN2dsMzhMSHloaGg0WXlNdHp2NDArUWJJeU1lZGFJb2dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjQ2OTQ4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpCV01KOGZpTmsxcTI3WWJjeVprbWlCV240b2h0Zm9WM3NWZWZLR2ZTaUdxSDVUYkcwYU03d0V2cnBMYUdvL25TUGVKeFpnQ1JaRWllblJBRENtbUpDZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.19%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUQ2SWxtMkxnVVhoTlRNaXlET1l6NjYyVGprUmU1dGtMUkhJM2VsK3h3d25sYWpoY1Y4Ly9qMGF4aFREMGNyQ05yU0QxSGpCVjkxOXRIV2VZSDZ1MXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjQ2OTQ5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CkVxUWxtTmozU29vS2tDalRYbi9KODcyYm1ZZEVkdXYzOGNPZzR1d0xIVmVGbkZyMjdqZDN6TXQveENpQThNSExWSUhydnZGRG5BZjJnWnhtTGkzcENRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.19%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNVBzUk9wQlFSOVZxMjZVb2hYVlB4dDJ2WTlWTldJRVVVNFpjMXRxaGpRZkY2cFR6dzBrdEFhZGdaaWM3NTErOUcrTlVCUzJIZHExNndpcVVLT1AxSEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjQ2OTQ4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpsa0tBNTduOEFNMXArQ0RRZHZGMzZINFhzTG84SWplN2VKZEdwR2toSVFtNVQ0RU1FdUt3NCt6TVFkNHJaODBFSzB5eWlFSld2VjhtOUdjZWVxYmlBdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.19%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9ua3hlWVNhUFdJMnpWMmpRZnRRczBBbU1yMC9ReG9oRVYzQVE2VDdoQXQ0dEU0THJKYWtLNUFsS3M1MTYvK2cremJ4WDVoOU1yeDhuL3ZQcksvOGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjQ2OTQ4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CnBrVFhSMGszU0NxSVorYmZIalpCaFNxRUljSWM1YVY5VmFwQXBPTGJ5eUxvTktaU01ueGQwSGJlaWdLazNPQ085Tm5LRm1ZSThMSFhadXNrYThMcENBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.19%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUhrK2dLQWNvRmVPSzRxUmQwcTluU0dKd0RIaVliWmpIRlRxTExBaERMdVBIMExYZzVzRVNPUS9ySXFnb1dzL1Q5cEtWelZoMi81QWVYNU11b0JVNVFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjQ2OTQ5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKNTJ3by9TRWJWVXQ1Wlk5T0o2d2tBamI1OU14bVAwelVYZk9KTExVRzRBbit4cVNpMU1UVzBGSlhxQlF6Y3hwdVBLVHlpQUdnSGtHaGk1K2s3U1V0QXc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.19%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.18",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUdacEVHWENXMGtHY1dhZUpjSVFZb09XK1FWQmtodDlpVnZiZEV1YndCMUQxSlY3SkdoOXVqSDVpUHZkbVZ0dHp4aklHKzI2THNnVjRnTzdXL3g0c2dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjI1NjIyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5nego5Q1NUTEtkZVc0emxCUGNJWGdwMlRpN01VOVBqN0J1R241VEZWdGFYazFTMks4dVBtcHBBUzNBZGpRL29XdC9OeTM3cTRZY2VsMzZvYnZudXVDT0hDQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.18%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9xMGI4SmFHS24zK254SWd6dGlLcDZCekYzR3Vmby9VQkhYandDUWl3MVFtMkRPMEcvNnBEclA1aWhrYS9ZR3pNcVFkS2dvbjZGdWwvRkxKa0o0RFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjI1NjIzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CkQrUzRVQU9pR1NaQi9hWklnWFc3WkprTzYvakIwSjhDd0ZpKy9Dcy94d3Q3akp5UFY3Mm93Z0lqcm12UzFNZE9pR1NOTXE0Yld5eElCa1BVQ0JQQ0NRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.18%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUJyZjAzN1BFVi8zN3RKZTV0STdmY2hiZnJ5cnFsV1owU2dXc2JvR2xCQzlnd2k4blBMaVBuZVVYU2NFN2Iwazl2eHBRYUNQSUMxdGdYWjI1YjVBQ3d3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjI1NjIyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpyN1Y4WHZUUDlhY0t5MFdyd3RzdWlUcjllaWs4Q3Q0MFo2amovRXFFOUpRMWRwNlVmWFdVS01pSWpaKzhsWXJEdlRiOE0zYVVaQXIzMDZqWkNyTmtCdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.18%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNURnRS9NNHVJQmJxNWhjK2tjZ0t3Qzh3WDJIbjA1cTZDMXpXMUZSWU9zUFl6TDF5dUR0S2lOanFSdEo1RENxUFIxM3JVY0k3ekU5b01BRi9jcE9LaFFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjI1NjIyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6Cmo5UTRKajAvS2hjc3RGWlBsakdqdE5HNEhCeFo5MjVzSWZNUHluSFZmekNvYWlXTTFUWDd6VmxaN05jalNNcWhUWEMzdWZxL1JmaXhhUWtUWlo0SkRBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.18%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUUrQ2ZCdG5DZWtsRDdpRlNXUXhRd2F2dmhkTEhQWnE5T2N2QVJaRDViSDgzcmhPTWplcHVuTHJkNVpqMkMwTSszekQwSExNMWRhZDBjWW9qTzZLUFFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNjI1NjIzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKWmhsUnJ2bVNWSjhST0xzekxDVkhTMkREdUFIdXhJR3BEZWg0MEZINVh1QzRoMm5KU1A1anViVG5SZnhvSjhQbml1QXFRd3RBKzNWdnJ0OENqeGZEQmc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.18%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.17",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUhSV3VKbXIrTDMva3FuekRVbFFkV1htZXhPZVc1TW1pcWNJRGdOSzY4aHRlQmtPNHRRNWt4MDNCYmtDSGdVdXFiR1krelE0alNaSWpKVDA0SFZhUGc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTYyOTQ4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpIamdCZkREYldydUtGU2VYd0tmNUFhUFdUb2lTSmZDU2k2RXY2d1dpTWlwMjFIN2t3VFQ3NUMyZ2FIUFJEczNtQ3RyaVppb25td1lFNGVVWU5UTTFDQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.17%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUFrSDgxQWdyTmlNM3JHNDFYdXN4ODdPSWNTaUsxa2l4L0Q0T3c2TlFWNmFDZG05UkhHd05WY0ZOc0VqM1YrTUtPeTlHV0g4TCs1Rnhaa3VZWDQ2YUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTYyOTQ5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6Ci9UbmI2TGJpc2ltb3lDVDNvVWVBY1c4SGU3dFkvL0ZUaXFjVE00SGRldUNyaXpqYUVFd3pjTE81SGduNzBEUlArejROWmNZanFmcVBKYnNNMVhTYUR3PT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.17%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUN6MXFXbGJpQk01cmtBRHRBSGs0azlXUzBxa2Z2WkR2MGtrU3QyWnNHdFhCYzJMUFZpRUNacUdOTVBqYytqVjZjODhyRCtoTnFyNUlnLzJTWXZtOFE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTYyOTQ4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpmZGpvWjJ5Sm5iaWJFOTJmRmhENjd6Q1VuR2Vzd2FVYzVzUkw2VHdmOGFRTC9TUmlqUlUxNDlzRmFEVUZQYndyZmRTNWxBaWNKMEtTcjRxZG1XRklCUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.17%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUcvd3ZVQ3JyRnN1OFF0NytoZlZRcHFPamlHRzI0T2tDSEhMamwwbVNMaCtkYTlPTSsyZEpiMkI5aTlMVklPRWtVRFB3Z1duRGtUUks0am1vU0VzMGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTYyOTQ5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CjQvRG1qSlJYbysrQnc1UVZFeU5iWUdTb2hFQkEyeFBhdS9JYVNKaVI0bFFjUm9PUk5uR0JMTHhhaDZtNXc3a3U5V2d6MWtTdWFJdi8xd3p3VnpzK0NRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.17%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUpuWWdZaXBmdlU1N1BLLytIT3N6blRXSEl6SDhBSFByaXY5SEp3eWtlaG5ycXFXSDdOMGJOUm1FYWZveVNZWjIvMnZnNzMxUjgvaGNTeFlwcjFKcndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNTYyOTQ5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKZWVzazNtbUozZHhpcGU4cEc0RE03WEVBUjJnMkdremRwUHl0dnZxNUtEc0cwQ0VoWHBVb1Z4TjFzaGhCVkxHUjVxb0lhU0hpeFcvUXAxUGxqYjVXQmc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.17%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.16",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU5BRDlIR3pzY1J6aGt6TGdsREpxL0JnWlFjUjlHNTBHMytXNWtCQyt4dXRVSEpoRldTNXF3ckxFM1AxUzVvZTgvYWRpejRyNmd6ZEV1THFzSHN4bVF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDc4MzE0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5nego5alJna1YxVTExbWFXcEFkYkROQWRLakNnTllwVkxoV1VpN3YwNW9wS3ZVN1ZiYTlSTW1jbVRwVm5NWFJWRERxWldvbEJ5TjVtY2o2ek9vbUdCRVFCQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.16%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUUxc2ExNURPT3NTRVQ2UkxTOVRBRjVvSm9NMkNrcFp5cmkzS3VSdDhJY2grbkVTZU9WZXZ1Vlh4UjZOMjhLSTJTOEVwSlF0b3NJVzB1SWo3ekg0Zmd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDc4MzE0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CnJnWnRFVXdSWXdwTERUUStrYWJiRHgzZGU5RTFRY1A1ZWJkU0dINW1DdWloMDAxVmdEdTdGd1g3NmhNR0g5YmJ6b1Axcjl0TGNiVmcyK3VSTUZoUkRnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.16%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUp6Z1BPUGxvREVjbFdZcEJJYnVrMGgwUWQ4SFdwTnhHNitZb20rdDhFOWkzVzVxdlZUd0N6Z1BGK2loM0Y0TVNUazBlZm1yY0t4NGN1Q0Z4anp3S1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDc4MzE0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negowN3BMOWFYaWo4MXJwdVhnWWs4bXlTUTRYeGp5dVNrOHBXTmYrSHpBSGx1M2NudGthVTR1Z0FGKzBtNkdodzQvd29Sb0s4cnRLOGVqakIxYng0WlBCQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.16%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU1aNEt4QWYzd1o0aEkrL1FTYmkyU29RaUo5WHBNdEM4RUdDaDFITGJoMlVIT2REUk9iVFh4MWFmRzZmSjBjSWdobkVETU9MRHYxMk5jQVdrNGc4YndNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDc4MzE0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CmVMYi9GbmMrTzBpMXFaaWFYQXpFTGV6ZVc3eUlESjl6U3NXOFQvZnY3L2JhZUdEYWJrUUZHaE9MNk82Y2tWQkp6ZlpzWWNPSG5RYWorbGhWbWVFR0RnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.16%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUxWZnhHL0p1Rm1pejN4UEdyWXl2Wk1JYXFPVm1VM29GcHVjc2VmQlhKODNiYWltcVNDM0loRFhxNEo4M0h3NXdBMkppd0ZvWTMvTE0xZlVkMHcrOEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDc4MzE0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKSXBhdlpZYzFKNzdjMGZKM2paNzFSRkZpc0gvay9CYlRBKytyV1NQTDhmUkNUbEZod1AxS3lnejQ0eWVzaUhrUjh6L2dpT25DWTRaUW96UllrbWowQ2c9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.16%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.15",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUZXOFE0di9iYXJVOVh6RDBQU0hid3hkZ2puMXU0bDlVUEVJT0ZaRWpMQ012YmVJdUc3dU9takNpakU3czZ0Y1IwYWVUYjV3a3hmMVdTdVNyVWk5RndzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDQ3Mzc4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpjdzZ5UVd6enZwSnIvMHhqMzBpYTRLRHlTS3N6UlRHcmRuUzZxall2RjJwa3M5NXZCRy9ZbExHcEo0Wi9Ua1d2V1Vqd2IxSFRRd0IzTHpWOXVuaXBEUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.15%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUxZdlRQOGFHb3dJTnYvNUplNWMyWCt0Y0Z6aVRvL0F5ZlNFc2tKNlJVellrNHQ2ekdUM0htOU5la2RqNXVOelRTK2RORWs2Y2lQT2M1bVNTNFBZa1FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDQ3Mzc4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CmtJVkt1RkZwKzUzazBybzdHTUhGUmJEQVZOemtOTzRGeGxiR0tieXRkaWM0OUpldG14MnF1L09QYXd2N0czbjNJRHRGV21KTG8rSXV6aHJTS1c0L0NRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.15%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUs1eEkxSUQyRkhuUmg5QXZCMEFRTnpJeDQ0RVc1WGhsbjEvT0JaS2t6c0Q4Q01jVnZBb09LektlaThOOGlDczY0MllCOUdGakZXZUMzbHNLNmM1NHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDQ3Mzc3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negphUHY1VndIeFY3VXB0VzNiYTVSS2FxUnkvVXZhMFBoeXNCUXJNMzEyTlQxM21naHZkV3ArRkVESlhvV1Q3bDh6a1NQUkw2VmFLNmZzeDc4M2VhZUVBQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.15%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUFGalpMYXlMVHY0T2ZmeWZjMDlua1hZKzVLbm5BTjBnZnBoUWt2aUFrZlZHSHYwRzNRaG4rWlg5c2w4MGJ2dGd4aCtDalgwRHc5U09Vd1ZHemh3MVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDQ3Mzc4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CmI2SWMvcm9vL3Y0OGF1QTFCVVNYelNpYmhPMENiQXdVMDRCOFJab3lOcTNiRnpsYUMwM2tmWjkrN01LTmZ6cTZ3VWR2eXdqcjdJQzZFYUUvcVIyUEFRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.15%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUkxWHlncHRUekpmSXMxd0VYTGppNkR1SEVPUzd6YzlYUFJGTkJERlpzaG9xOUVmMERuc1lCdjBkQWtNWVpIemZNa0MxeUNOUkpMWGlOeHhSMDY3SEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxNDQ3Mzc4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKQ2dSeE85Q0pNQjBka2pYV20wUHZkNktDZTByL2VTOVJXaTBZYnc1QWhDYm5GbEN2aHJLY29QMGpFTjdLNlpCWWdSK05ac1FMcFZMU3lSWWJVVjZVQ2c9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.15%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.14",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUcya1hsL2RMbVN6bXV6M1dwVWlTaWc0Sml5WUxwUjhVNDFNOVpIOE9nTTVrRVkrenRZNW1kMWsraS9ZSlhCY2NmdmJjaFpYb3d6Q1Y4YjVOK0RrZGd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMzM2NDk2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5nego1cTd1bk5tRno3L2huTjFLLzJXalNuQXNmLzg1bHdqdWJncUpXVU96WTRRdUdBTTNSSWdjbzJsTGZUdk9DLzlHbWRxMDdEbkVpWk5meVpHS01KMFhBUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.14%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUJTYkhCR1VySFRhVmlMdWF5MFUvVU1GUXZpYk5UTUdLM29ZZXNhT3BweG5NSVpobDRLNE9iQ1BCc2ordXE1Tmhqa1NMRzBhQ045U0ZObmZ6VHFMNXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMzM2NDk2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CnlVZ05QZEU0RUN6OFdrREs2Yk16bE01Vm5jL2tmc25QMllVeVhDcW9kem1GKysxQlhic3ZQV2x5azlXQmtHb0dEcXVCY0k2WmxCQy9Kb2xXc05CekFRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.14%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUJXbTQ0MFJKOUNTYU9pdjRGNi9CcnZCWjhlTGtQS0crN1hvYzd5V3FhdnlHTksxd2FOMXErNE5hWEVTSTcxUk1zYnBwVnladHBNd1M3bjNLdmZ0ZWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMzM2NDk2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpqVWh1Ky9pcnMyN1dGVXlKWnRTR1FLUXI2ZHl5L204bmhaZkQ3OEsweEYzUHNuQlYzUk9mZ3QvYzhaZ0lGLzdsQjF2R2cxK0hQNDJYY3g2WW84Z3pCQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.14%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUlCbTFpUVVkTVpBRTdEbWNob0RpTjJJbGx4dXo3Y2pEN2FjVkJvTEh4RkJxaC9WYVYzaHlubXNnZzA5Uld6QVdXSjBHbHVJNWdWRXpGaCthOWdiSlFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMzM2NDk2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6ClVuc0hvZzJ2SnFubnRWcUFMN05td2tEWDNkcXZJWHFVRHk1RVl6Yyt2QjhNZExTL0YyKzVxa3cvSnFoKzk2OEFvS3ZGNGwzL0h3U2lKU0JqN3FJU0JRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.14%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9CbElKaWZ4OEJoazRFbzlHOHdVdFpKTElhQzhKMWZBQTdXbGtTdkQ1djhmZXBWTWJWdzBDMWxsSVR2eDVlTkx3UDVDUGpIZG9yRE0yekZTYWc0RkFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMzM2NDk2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKMVFaRk1VU1NuRVFxY2tvVXR4UVhDdGI5Zk9OQUdqd3dlVVdObXhPb0JiYXNyNWpRT1p0THgrRk8vK2xCcE5BaGpZSlBET1JsaVoxRk1rTFVYcFczQkE9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.14%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.13",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUxCRnlBSktxOUpseDB3TUs5amRzQUVQTnROdnZGWE1oczZUZHJ5eUZ4N3pGdnhLMmtoWXVpMEQ3NWs5Zks1ak5mZGVLUkR5ZVB1K1YyL2JraU8rUmc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMjg5MjY2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5nego4aTVoaUVlWmpTbjRpcEhIK3REMTZxWDdMbmlPMk1rU1BkUWxwV2ZDNUFoK1dlamN6azV3eERRUitWR1ZGcmhUSzZGcTg4MGZMeWZucTBHeXIxU05CZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.13%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNVBWUVRWUi9nbTdackk2cjVUeHNmOCtJckh5a2NVRkRJb0dzeGdhNXhJZmNmSVdVMDUzRVMwVWJueDR0b3h6anZoMkZNcGs3d2M4VDhpYnY5a1lJSUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMjg5MjY3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CncrN0k2YWs0eTJTcjVWbFRKS0NVaUtqK2ZWMjRDdVhpNGtkejhjSWJCeFFYZmZ0R2hncU9NTzFCZGozV2VqK2JGcjhkanU1VUZQYktUZHdYdGdhMERBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.13%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUttUmdHWUcyakQwYTJXeFYzdmEwVklxUjB2dHczOENBM1Faa3E0SU44aUFkU1V6WlRkY2JUQ2dxc0Y2cTJLZUhFc2pZamRjSUlxaVFXNU9zTHpuTHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMjg5MjY2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpQRzZXNWJRUzZvNnFDWkliTnlwVHlQK2tyaEhzbUsxN2ZBL3ZackVWT2JvOEFOL25aMlpMYXlJS0d1amg2elFNRi9aSzBTVGFvd1ZJeHlyMGFtb2lCUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.13%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUxUaitzeU5Oam9abDBkSGlSVEFqSlRTTkVYYUlsV0JlY1d5cUI2UDd6dGRZZGR2aEtaM2FjOVNvWmpkQ0UrendtUVR0VUlwY0NaSG02RG1QVnRkK0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMjg5MjY2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6ClNHU3JyZDQ5Q2s2cjB2SnBPbjhFYnp0L0Q3Znd5Q0JkRnlRM3piVW9OZDRPc01nZkYzT1NSenBob1VlbUlqemVYUVFjcGVmRFBvMzhSMHN6YkdCQ0RnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.13%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUtvTFhSTGZHTWFYOXJ1ZUZUNVFLckVIeU5aNVd6bXBZZmRxVXc4N3kreDNRNTB4QkdjSkltMDkydGtENWNGQmlSdWRFVkdNT1VPc0laTzZ6alZVVWd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkxMjg5MjY2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKeW5hVFhXYlo3a1Z3YzVDZDZ5bm03d0pkT3lhZTdVQkRWRks0Zk9WMDBXNlptcU5vTVJiSCtCcVVyRG5nb3N2YzRzT1hPS09Kd0FCZlZzeGFDZnJOQlE9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.13%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.12",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUdrTStFVlN2bTVibmFqTGF6cWlGendFWnhGSTV6Tk1EWGMzSWNNTEYyblFuRVpTR3RWMnFwdlhnSVd5b2EyOHF2K1NkTG1YUVlJOVNzRGJqc3lqMFFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwOTE2Mzc0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negp6RW1RK0lQbzBMa1FQcG9xczR1L3FYWDd4V2tVbnpSdUtkMklKb0UvdDJqMFlEVzBlblUzUVIrREJKT1VYbjlaUm15MktjT0ZJZkZzbVltTDJmL1RDdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.12%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9tdjgrNzY4ZkROSk1Iczl4cW9wM0M3NW9SWWpxenVsOEhUOTdJWjB2RGJoOTVWWFdkUG9jdS9qUTJwTHZKTktOY0F4TDMyZ1Q3ejlBTWhrMlgvL3dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwOTE2Mzc1CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6Cks0ckE3YnhUZkJqRThrUVBjU2E2QjRXdk9aeEV2UXdFTk5lcGhKRlAvOFFHNlBrbldNNVQ0c2h3YUx4TTBPSWFxUmROWVdwTUNZZkxPeExMZ3VZSURBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.12%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUlWbUYvcy9OdnlSRDhMWk5GYnllaDdESDZoaFl3Sk5IWHk1aWZsTkQvNGlNem5OTUgwbjg5VnYwQTJSc0NvUTZjYSt5d1I5K0RwbUNkVnc0bFNhOWdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwOTE2Mzc0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpmbnJITnloRno1Q3c5Z1FVcjB3Tmgwc0xVS1lvbllHRHlwMko0TFNnaVpuWXR6WHV5MnVIYUh3bm9zKzFvbFRtQ1V1RHMxZ3k2am45dGorMFJJQnZDUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.12%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUp5eXpyWHpONG1SUGsxM1lrRnFmMWhHSmxMd2R2WGtFVTN3STRIWFdObkgvMENVcXJjQ3ZQTmhPcmg2dmd4Z2NHQ0JQZ3kxclVKRzRGVDV0MUFFclF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwOTE2Mzc0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CnZDek82d1ZwalI5U3UyWkhGQlQ5aWdpRDR0c05kdENSZDB0K1ZSQkUwVnUvTlREZWRqL2tkN3ZtMG5xZXE5T08vVy9wR2Jjalk2RGt0VXg5V1VhMkN3PT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.12%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUNtTjNZbGNWMEtCZFEzSDJTZW42RXc3ZVdmTVg0Y2htSjBjNUpiTFdhVGoxbVhDSHpydkhJeUFnTDIzZDc3RmNxRzlKQzZPU0xDT1RBUjVIdzJUQVFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwOTE2Mzc0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKbkRSQTBUTHd4QTkxYUVhVXREVmtHN083VjF1TkRRb0dxYm1qU2xLaERoY2Q3ZGdvNDdGNHROemJmRE91eEFBSHQ3azg1cW1Zb1JMY2VPYy9IY2oyRGc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.12%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.11",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUl0ZzZUeXIyVGdhSUR6di9zbi9KTVF6Y2lZV0k2clVNMVlKT1ZScm1renNZRzV5RlFTYTlQdXlCbTNyVGlzMHZtZjRKZ01JWUszYWVhejBxWE9Xc2dzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwNzY4MzIyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpRLzVCeUxxaE1CQXgvcSttSHNHaFlQZGNBVFY4YXlrSEtBb3gzekRpajQwL21VQ1pRTUpuTEI2YkFIRXUwNlRndEZkdjR2dm5FYmRvNTV3RElwd1FEZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.11%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUk4Q0Fwa0NDdDhzUFlhZnZ3SmZ3eTlLQzkvVzJrOFhtUDJVZjRUVGFJbXZMRmRqUkpnS1c4V21YZXh3QlRMSWFLMlhWb0l0T0lKenlOb1Q1SnRFWVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwNzY4MzIyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CkxpbHFFOVUxV005MUxjajFnUFlaYmRtUnRuMG5QY0VCSnRPWmdRS05jUWMrSkJQb0dZMjhIbVlkZHgvS0VaRk4reEJ6SXZka0dudDhIK1VRNjBqb0RnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.11%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUVTaWMzeTJZUW8xSFpyZjVnT2FKdHpZQS8xeGl1TDI2Z05VTmJWNkdNMFlQOEhIOWQrR3g1QS9YUGh5SVdaM3Rrbm9FNWJCcDR6WWhscm9IZnpYdkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwNzY4MzIxCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpLSmgrR3VXNTVMeHg2Q2VYOHNwUTJuVXFWUVI0KzNaZzl4WXNmTkl6THFVSDZ1TGM3TmRHMnhmOVNKYXFVM1pCSDdaMEtlZjNrVkpxYldnSTJjWW9EQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.11%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUxPSCtkS0FheWRPeG85eTM2cTZrS3hMdnIzS2tCZFFZT0ZzM05pVmpQRStRaGc0dUtoSFJhUGFsZjhwOG1ra2IrQXhWTUI2KzZpMlVMSHA5Rko3RncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwNzY4MzIyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CldCUmo1SUZENjdHZ0tZQkVCL2lmRlgvWnQyZjY5TmxTVHk3dCswbisvUHZhNEszUDdPUXRwMnNtNytpQU1HSGJHYVdjSWI3aGVMSjFGT2hKenlONkRnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.11%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNURCQkdoOStScC83RWM1REpWbkRHZWplbGo2SmZCSUVCeXByZlpZME9XbWhJb1JHWVlPSUhzZWY3TCtXOUtuY3lvVGNoZFhhQjYrcWZFSWdXZVY4Z1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkwNzY4MzIyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKV0w1SHVTMlhKZXNJaWtlakhPZ1dqWW9kanl6ZmtzN2hCQ2JMWU00cmhXbEdWTE9yNE5uWUZETlVrdThBY0tZU0FCV0Q3aEhoZFg3VGtPaW1pRi9zREE9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.11%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.10",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNURPdjJkL1hvUkxKbSt0L2NaOGZjWG82WDA4UXZuNFVQQkhISk5Lbmh5OGFhOEJ5Q0pseVFkMGZKaWpkNm1CUFNjWWUzVjVXNTBUZk9qdzRZODBXcVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MTg4OTcxCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negp5eDljUkNaRllvTEdwSWFmb3Qxc2UrSzg0TWowbEtyM0d2aUxUTDVPOFFiZWNhbnE2UHVoT2EyakZXN0Vlc0pnVFZiME1rT3U5YmtidjhEQUh4Q1NBUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.10%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUM1SXZVU0JTSFBidGlnS2hxUEZ4eEVqdTFOem9GczE5V0pHODdCR1c3cU5xSE1aYU96TnRtVFRJVEg3dURmU2tJbk81ZWN1bzdSenFpTHFYTHNaT2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MTg4OTcxCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CkpsVnNQZlNZdndBUHVGck0wK1lNRDNQaHN0UHVaMEo0Z2pRZmMyQXBPY0huTEZjTWlWZjBlT1VuN1pvbUdoQTlTWjZFbyt5TmpxTlk5UVp1YjNUNENBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.10%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU10cFBncU1mZWdZeitod2c2QmN4RzFMa3A3akFicjFHMERTdWplMmZzY25LUnAxZkJNZjJiNzhNYXlhb0hjQ3NxUE5JbUw2Ty9Oa3k2WVpxamtDM2dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MTg4OTcwCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpGWWFiMkF3R05GZGVwSVZWYVNkeDNNUTRCMFliTWVpQ21KT1A3OSthQ0Y5Z2VqdXhnNnhxbk53REtYcUM0QlNSTExnYmljTWNNRnJBVUw1M005cFBDUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.10%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNURkM2EzMUdSaHh3UGxkTkRGSUNGYmdNeUY4VmJpNEtNUWZXR1Zzbjlwd2NHUmFjRWhqSzJNcm1Da3JRc2p0YzZKZzJkbWJicEFoWnhrMzF1VDlac1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MTg4OTcxCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6Cng0WklsbVh6cllZdnNLUEY2dmgwV3lwYU9lNExXZjRJN1l3R2gyUFZNZ0tnb2xEQ3RLdUdaTW5HQit0UHlMZi90U3FscjIxaEJFU0x0anU4Q0gwWkRnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.10%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUw2V1d5WmF4N296MVVCNmg0VWYrbGo4M0k0RnNEcncxMExRR0hpZVdFeExyTWNRQStkMmFQV0RMSTFqditFQXNGOG5ic09KYy9XNXNnNXoxcU0vaVE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MTg4OTcxCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKTENucDY5NksyRHVrTGVkNGhhbXNyZGhtUTc2d1ZUcUJRR1FBTzM4OGtUU3hYZ1dOWmpsQkp4RTQ5TC9UK3dTRHJ4dTl4UkY0OG54WnZ3cmk0dUg3Q2c9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.10%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.9",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUdYelBWeUkrQU9ncGtQaEM4NElqQlpOSzhHenpCUDdSUVBsbTR1QUQ3YWNSNXQ3Z0d1eDlxUlBpRWJFWXRvRmpRKzBESFFUem9yeHFDRmgrQzd0cWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MTAwNjEzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negprZmRWa092ZFZacXc4MjhNS3BtMTdEbmw4VGJVVzF4c29OeHorK3NHWHdxS0pGaWVXYlUyN0hjSjdYVGczUEtMVnh2U2VldVFMWWk3KzNNQXVvbTFEZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.9%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUcrUTBqQkd4azVoMGpIR0V0ZTY0L3duTktvT0c3UUNFVkR2clNXeEVFYVdaczhJbUwwaGN1RGVBM1RHZ1RKc3daM1haUURRUGZDU21POWZ2RnNMM1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MTAwNjE0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6ClFLdmw4Ly9LVkFYcE5pZVdWQTlBay8zL1hpYTd0NFYvUWhlZzUyKzdmQk5vblR0ZnkrQnYrc20rSmtRblh1TEZ5aENUZ2dTbVRUb0ZrWVhNNDRxUUFnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.9%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUkwWnp3OTN4UEZYMDF1dlB4M2FmajduMUgrNzJwMkxHL09oVVdnbG16NHlKVFVaZTNtM1JnVytlSzNSbWY5a3FacDBxRDZhNk40N1A4eHJOTElFWlFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MTAwNjEzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpFUjVtcmMxNHZ3SU9xWjQ5YWorKy9lbFplU3dyK1B6aVVyei9IbEJvOXB6cWp2VXZxRi9Sby9tYXBheDhkSDNVb05BNG50RTM2MGphZUdJTEZkZG5CQT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.9%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUlCckxYcGF0SlR2SDBKRm56WjlvaFF1YkJ4S0tvZWRmOHZ2NmM0NjV1aVhWM0dyWk1mb3k0UEtNRlMvUTZZSEx0SFNYV3crcW5vNlBaNEtUMktKRVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MTAwNjE0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CkRybzlQTHp6T29ET0hBZ0J3MGVad0dVcUt2NnAwbDR2VDVENVh3NmtsZTduWGRGUjlTN3hGdzRFMEZ3OWIySUNVSVZ6Vzc5cHpES3kyTStuUlM1V0FRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.9%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUkydEcvRkQ5RkVBYmJweHJqaFNrM2czYUpqRkk5M2s4UDA4RU4zOTdmUTdtc0hQYUtGYkcyd3FBNWZqaWpkWG9yS3RZUlV5bWRLTitoUW9jY2VSekFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg4MTAwNjE0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKeFNQdDh5MDg3UVR3NTNUeDlHaVFZSEJKdStSNkRrZnU1Y1NBSjV0dGpoNkcxSE1hNUZsSFFadHg0ejFGZHdQYVk1ek4vdVluTnJMQ3VXK3ptaVpxRGc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.9%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.8",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUl4WEZFYW9kUHh1UGpQODFZSVlOOVI2WTY4UVlQUGZtNTZFbVdlTFliVERLWHM4UnF4OFhqSWhQdEJuZmp1azI4ZlROc20zUlhBT0pwNXJ1UGZvM0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3OTcxMTA2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5nego2dUpnWW5KdlQrcS9xbURzdDVzUGErSnpIQ1Exdk9LbkpjT1BqVlBScDNjQUttaE1LdVZVNGlRZWZnSE52M29BR3ZFMC9jbU5oRUNjbGhUK2h0OVdCZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.8%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUpUNnJtU2x4cjFCTmc3cmYyZWVHN2h6QmZ0Zi84L2ZuT2hDRUZabnZ5Z1Y0cGh4VGc2dDN4bFZRdTQyV2d6UGRQYkJLeWpHSnBkQmZZVWdmcGExVGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3OTcxMTA3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CkcreXdTOVEwRVYvdnUwTU1HQkhQZUMvQ3pLLzVDZmw3ZTdPa20wdFR2cjNKbDVVZk5QVlRUQml4U0UxRW9PNmpFS1B6dFNVN1pWNVJCNTU5ajgyTUJnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.8%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUVsZUV2VVhSRjdnblhZYXpqTnVIeWw2aGJRVnFSS2Nrb3pGYnVJUnl1U2tFclNPZlRqa0hwMlN0TUxYa1JHTGJpdUVONml2TkEyK3pvaXlnbGo2Z2dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3OTcxMTA2CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpkcE9XMzIyNFV2b2J1RXdSOUZMZm5RZ25oMXNhY1Ric0pOanhKbHBOcCtDTzZWN3J5R043VWRDeE5oMFdCUHAyZGhSamNESW1vZWc4NGxuZW8yemdEdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.8%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUR3NldFcDR5RzZCTnZPamRFdnFCd3o4cWo1Z1oyTSszRDkvK2VISnZyai85a1N1L3dkaUFPSndmR3JKQ09wMTJQekhBb0hzcDR2MTlWNzlLci9QRXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3OTcxMTA3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CnBZZU5WNFFqaWE5N054ZjF0SzlFenF3eTFRV291d0lHWlNxSDlrSWdJYnBjTTg3azlMRUdDSjNZdlprNGdKbmc2NnFRUlE4T0xCL0dVMCtsZ28rVUFnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.8%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUpmRVJ5aEtZc2JnVFEyL1ZWc0QwanFqUVR2MUE0MVJFeDRjRG8vZmZFMTBxSGFRMHlSeU5RTnRTR21lVHYyVnRzek1DRE9yU1JRQVpCMXNsWG9tTlE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3OTcxMTA3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKcS9yT3NFQWphZkpCaEg5MjlxK3NuUmw5aHNROXo3eno3QTlHbkNJcVlxKzg2RENkODEzWldiekdGd0tzQTh5YjJUN2Zsam9ZWnBySGJWRWR1a3IrRFE9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.8%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.7",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUZadmc2TW1MK0xoTkcxVTZjcGpoUzdhanJQMW52ODNmLzUrbEFkSjY2bUVEU2lMYkoyMkZOMEhPamF5VG10K1psU1lBaFVndnRMckhTWjZRTkhxV0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MzgwMDE4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpKVE1jOUFZT3FLVXN2aXhXTGhyMTUrYmtMdmZ0L0pUeTAzS0RWVUprNjd1T3g4ZFZtdkMrb2hkVTRvUDloK0lqbjM0YWE0YjR4UGRpc2F4Zm9mRndDZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.7%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUM5YU5aYktlUGpFM3RWNmtzb2RPWHliNElNUEx6MzJkODd6TjhkSW1pd1Z1dmJmazU2U3BGNjhRcVZibnRhRTJCVUF2RmFYZFlrODFob21tQW9zaFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MzgwMDE5CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CjdOZVZ3aWt0dnl2eHhlVVBYSGVoZEFKOE91WHNiNWplT0JyQlljZDhFdFk0dDIvRHV6OFg1b09aTWdDbmVYQzgwVStrZHB3RkxnbE90TlB0TzI1QUNRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.7%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUVTUVdCQ1pvbDg1UENvRFlsRmtnQ0RQWVEzejc3dlUrZmtWMjBBNzZhci90c2NyMzJXa1U0blRRVjd3VTg0UUttM1Q2RERNbzV6ZXY4alNCNWs5a0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MzgwMDE4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpQcHZTR01jS21KNW9zQm9JVTdxakJINDRVVG9LTkJqell4dVZvVWhHdytDT1ROeVhUdzZ1R0FnaGZvMU4yL1o0aE5LSUo1cWU5M2ZsUnVRVFFQVTRDUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.7%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNVBBUkZjZ3U0WTIzRXp5cXJiVFdiV3JrdUF6Sk11dFMyYmFZL2Fxc1VsTFU2cFQzSGNWcWU4MU9UaThKa2ZzVGJaUm9zTzB0blg1WXdQc0hMRkxSTUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MzgwMDE4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CjI5U0RNZStzUTJOTmdkS0RjYVV4WXRxejZWZ203QVBJc2RZc0cwWXdwRzdPdnp1VE16TTJPRDJSUzI5SzVCS004ZGlUWVd1MlhLRk1Fam1qVWZlNEF3PT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.7%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUFHd2J4L0Nwci9FWEV4blE0OG5qY0p2N0EyeWxURDJXd2lVSzA5a0RTUWRrclFXTER1NXI1UnU2RUp3RmhQM0puUVNuZ01vUnkxSlZTMEtSMVAzNWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg3MzgwMDE4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKcUQzajR2MkxHWmlWUFRxSGJZVTRXN2psVXR3WjN2RDRCb1ZuUUt2QnVLTnFWZ2p3Ly9aV2RudjR5NG5vQWxDS2pKb044UW1iLzlKUmd0OGRjTEFhRGc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.7%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.6",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU4xNC9hZUgzbVp1c29CTW51UUx5MUdwL2xLZjczeXFZM2ZHWlIzY2ZwcEpCRkludkViMkJDVjZVTm82T3VJd2h1TU1md2dyd29ZY2tkMDluSnRsbkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2OTc4NDk4CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpFNS83Y05TRVhoR2ZmVUxsRi81WXJuZm5kdkhGOEtYbVR2b3dEMFg3cWxKRnd6V2JMVWVEOG1jdXRtWVpnUVI1c3VibE9RRmNxR3NJc0l5T3BZQnNBUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.6%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUJ5QTJUTVdhSFdndFlRWFNyOHRGYTVNRjlqSzIzYlcvM0JvNWtHVElCVVBCSUFLS0NiVU53djV0VWZuZU5JcThVQkg1R1ZpZXVKTGxVbHpEc3JMMnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2OTc4NDk3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CnZpaXEvTWJWRnRFTEtZblZzTGp5S3FhTVdQdk9IOHBjWDBkWlNyUDlCMkRsMGJsc1Vhb29neXdaRjZ5K3UwNXNQNGFLNGdsNUlLRU8wS1pTVi9BZUNBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.6%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUE0RldEWkhYRy9zOGtqRTZwSTRVUjVLOGtvWHUveWppZURpQjZLcklsQk13aEhFMGZESjN5VGc1VkI0WVRxMk5GNFlrM0RhZ0tXdnlUY0hlckp3b1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2OTc4NDk3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpPN2NVWEszRGdPQWpzc21yYUtMYk5sWEVmYzdZL2F4U2FCUFhUeDJteTE3VXFOWHdVc29jZHprSit6cytHZkhvMDNQVzBEWjNSSGhMcnhNZ04vRFJDUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.6%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUJPOFFmZmtDRzdDRVI0V25LNFRuVnEzYXMxZi92TjdkR0R0bDNBZGU4ckpoVHRmWTRPemk1RGYvUkswNHowNkZFVEsrMnNqOVJ6dWFlUVZwTUY3VXdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2OTc4NDk3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CnJUUGNUaHFWUWY0YU1DWFlvNDQ1bkpWNnlnVHJlU3JIM2JYOC9tb3huV1pDUUhtWVdYeGQ1R0pzV1hLREdIczJqZ2JWbEFDaEc4ck1CUFYxWk8xNEFBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.6%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNVBxVUdYMnp3RVNqaHFHdjkvMTljK09vRDIwdzFiVXNkKzM0RWozRWlZVXJucVpEekpPclhVNjEzL0J1SHR3RDBQLzRPUHd0aGxFSDhUblpwdFFkOHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2OTc4NDk3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKYURtNGRiK094bC82N0F1dng3czBPWTFLdDNNOTF6cDJrbEFTU0NSTCtyZ1RmbWJGWXpTMkxabDV1cXN4VWs3VzlWeTNxRmZRWWRNaW0wV0krU1NTQ0E9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.6%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.5",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUNoQmtvc2JaRFFSa1RjN29OaUU0MzM1VitWbDRPdDZJQng4YXBRRmpGYXdNVTFvRGxibzlKZjB6NW9uczF6VlZnZjFZTU1FZVpyMmxnZUVjUFJzNXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODg4NDc0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpxU2JwQlBaVGxpYkU3TXVNQzRTTUVId0UvVThRVCthTG0wUGw1TUZ3VEFlVTFsYnRBZE5rMjh5dEg1NjNLUnlLa0lBOE5pbDRiQVM1ZjVhZncwTHFDUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.5%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNVBqc09Rd3ZLRTJSaGE4RlEzRnJyakJrM1NRK29CbE8va1VYb2JNNDYrcVhvN0o5TG9vZVVGR3JKUkgwR2VNVTdTRmpPcHhvUUMvdktJekx6OGFEdGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODg4NDc0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CnNwdTVOblhmOXpXcnl4cE1HUmhsZkV6Sk1TOEtPdlcrc0hvSDUwL3lwSXBlNEwxZmpsWXhyanJqaG0wV21DVXF1WklyU1ppU2pERzBGTWVQekoxT0J3PT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.5%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUJlUW0vTVRpeWFxL0FQU080Z0taOTdtd3RpYVI4RllKMm5WVllBd25ucThWVURBTWJZQlZIYzFybGMvakV4VFhzblRuTnZXV2J0cXhYNTROOUJlTmc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODg4NDczCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpBSk5uZThibUdReGV6VitlUU5NcEpLcWRmTGl3dlVCT3FWTUE4cmFtaDN4NjRBc1ZPbUN2aE5TVm9mQnRtWlBObkJVU1FNYU1TQnIraXVsVFBaSldEdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.5%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9aTHNoY0VKeVhOK1A2VGlBNHRWc25QZEtiaDNsc3VTOVN1aEhtUC84VUdOaUNndHhhMndNc2kvNHZENnNxMi9XK21HeGM1TjhRVGRUNWJaYmJ5MUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODg4NDczCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6Cjh5eDB6WHNUSER2L2RFMWRpdmxyd0haOHdsSWRya0xramIzSmJnQlJ4STJsUmFaaGUrRk9mTWRzUU4rRmY1RmN0QW8yaUJTRkdNbDc4UzdSNEZZZEJRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.5%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9EblZHTTJYTDlkbHQ1OWR0Y1NMZzk5T05Jc0g4L0hBaUhNUjdyTEhkSGJKTUFwVHdxbDQ5RWU4alBER2lGSHcra0JvYk90clBpZEpQVUN0MVhST2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODg4NDczCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKTkVpeW02QW5hQkxrTWNueldiOXk3TzRsZUliQVdRRUtOYy9pUnB5dU5tcU5hdmlXcnRjNXg4M2FuRFRvWnFKTDFjaWkwRUlYeFcxOWZqdDlXNjJCQWc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.5%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.4",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUhuNmJrbzROeFF3WDArNStFWTl1ZXp2eERqQWkveVdaNzRtT3hWN1F3RnpyOFQrWkVHRSs1ckh2dFlvU09EOFJubGNvSnNOMVJQeVpiZUY1TDV1dmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgyNjkzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negovLzNzOTJOY0lEQWtGV2d6c2k3bUtQV1BxZU1yaVZhMzRQVW1iSFRmeFl2U1hjQVJTQ2F3TW9TRWtNYWtaYjJ6Q0NzLzBYdDJKSXlUa0YxcUdyNWJCZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.4%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUNYSkw5ZnBrUkNEK2kzcVEwMStLRXJPb1huWW8wK2lyNXYrbXN6R3BQLzN0eWNKSHM3WXd0Y3NjaldkaERYNjRPcHRCSTNTR1VIbXM3Q1hjZlZYeXdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgyNjkzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6ClNRZmxkVkxDaTFlL2x1SVp0SHJoUkN1SkQrdHFmRUdINFdLZ2duTUNkaW9MNWdwQlJaQlN5VU9ISUtpdEhBc1pqb1pWbUNTbmhpQ2lnSktLVXU2U0N3PT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.4%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNVBaU1J1Rk0zNTBhamdHQy9TQkU0Y0U2cm95L3R4cmlVMTBKdjhXQkJMb1A3Q3p0SnUzY2JNOE1kYXZLVXVwVkZhWHlHbnlYanJtanorSGQvcjVCZFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgyNjkyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpma0xBNmE2UXRxd1BnNXVYVkpSZ3VTM0p3c2ZqWm1KNW9nbStGbi9acXJYNEZYOEp6SEllL2ozcTJvU25aS1FlaXVONHVSUkhwODlFTUMwYnlLVjlEdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.4%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU1DbDVJOTQwb2xvQ24xWFRta2RTU21TUzMwN2FHTkI3M0t1dnhlaFpvSlVDRWhIK095cHVkenBkejFDQndCYmZJQUlVY09zR1JaK2ZBZGdWcGwrRWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgyNjkzCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CjVCMTB0YnVlS09wZUV4Uzd4enhNcG5PUHVYWnZpS1BhWU1FOUFjQjAvaTB0VURUNWVtZllVakE0dG1CUjV3UzBPOENnbytReENMTVRFa2F6dWRlUEJ3PT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.4%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUdEb2ZpMmxXWVBPeG1NUU1VSlI2TTNCR1dydXpOR2N3MU5lRE1PVVNZSk1zK1RPK3ptNk56V05CeHJVaENWN0tCZG1KTXlFZjhocXZYL2d1bmwwL0F3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODgyNjkyCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKcm5IaTNndHN2NVFFcnlSMnppOG1ubTM1SXdlMUlBUCtXL0xvNy9tMTdBU1JRZGtXR0dpQUZTakNjbS9YUm81WGpzYlpmTndCUDZWTy9CYkFoOWs1RHc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.4%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.3",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU5EV1U1QVIrKzZ3dkt4U1gwMVRrZTBNN2RuN01IdmM1d2xwVzVIOUdvb3pwM2JrV25TU2dRUHVha1BpcWp3WWtTOWtWZUd2MENwVE9Nd2lMb1Bxb2dRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODc3MDgwCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpjYzQ1U1MzdXB3RlFHeDllR21Cc2UxaTQ3V2ZDNzNpUE5FK2hIMVJoRHFtZVFVYVEyTzNtY3Z4dlNobGJ2eFRrNFJUOTZ4bk5jblZpNmV2VlRXSmRCdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.3%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUZQaGRYRUc0TmdvZGpPRlI1QTJpSTNWWW5QTkVIa3JjMlNjWTcrQnkrczVsVzgveTRzMWpEbCtZZmlWMWM5L2tWVkZhQ1FYT1pvNWxzYXU3dzNocFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODc3MDgwCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CkdvZzR2aUJBeS9QM0ZnSzRTR0NTUUdRd2pjNDJFZjlUdi9XL1NrYkREZSsxVzZkNWlvelc2bTBKYys3elRxdG9ESHdiWVVkWGtkUVY4aitQWUltUUJnPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.3%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUU3NkIxcXZBNkxQNXQ1dmxFd1JwZ0tud1BMK3V1OGdVaUtQZ3IzRGYzRlNIOHZ4Qllrdlh3QW9mS05BNDZ4QUZOaWdEZ1VuNDZKbmUxUXdLZmkwL3dnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODc3MDgwCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpYa3RWTjdYa0tiMVkyZ3BKdzdENkFqR29PSFl1R0xaUzZ0S1FhOVB1bmJjNTlkekVzT3NFNTBEczJQTDZadU9MRThwYm1aT3U5bGVZNnN3MFJZcWlDZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.3%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUFnTlZvYWdlcGVXTlVUdElLZTIxWnFJdGgwa3ZDbGNUTmxmSjcxRHdlVUxQWldDM1RMQk9lU3RXRDJXcHBJQzNlVjRXRXFDLzhzYnpJc1UyRkNEc0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODc3MDgwCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6CkJWZm5FMWxhL2JEcFVJcEg5aDRiVElxMjhBc3FGVThKTTJQT0tMUkh0Z1F1V3dHeTF2VDBOamF0alNrTVpkQlFlblo1VFRLeHEvVzlEQ0ZQUTk4T0FRPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.3%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUh4S0lUclpvVkE5RWNvaXR6bktWa3llZ0E5cjZnWXNLMnA1aG5pOHQ1Z2NBajJiUVFCc2ozNjJ0Wk04R2lMb0JxdENkcytLRVVvWlNrM2VxU3ZYK1FNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2ODc3MDgwCWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKYjByaGxsdWNRL0YvVXlUV0I2SlI3bzA4QWN3MVJBd1UyVWE4dThpMW9UL0F1UlhsT3ZncDZPV3liVW40QnBTQy83M0JRZzVaVHRIcDFQTXVheHFqREE9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.3%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.2",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUQ5cDMrVlFaaGtKRnN3TXZKbFh2VjJUd0F2SjZncG5YK1R5cDFwOG9ja1V4YVlXZjN5Zk9wWGpkeXdIZTJQNE9DOTlyTkdNTWRPWXp2MVhpbTM3R1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NzIyMjY3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negpCZmZwWktjelEvUjYwcjg3RnFVc3Fqd3hHRDVXUEZRSjRKazhEczVsQWhOQTFNRk5GaHZjUjluZysyMGlNOVZWVXhNc3hkdVJIS1kwU2lxRHIwVXFDdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.2%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUtyYjZRUlM5dUV2RnAyUkZDOTVpaHJSc0hkYTJ3TTBYSm12WCtmNjVvc29kTHRaTnhmQWliRWhjcGVONTE0a2lPRGo3dTdhUS9ERk5oOXd2OWlBYWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NzIyMjY3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6CnVjVXNVbUZSem9ndE1oQThEOWY4dXRQbnFscXFmVU1YNEtkTXRUSHFsVU42a21DSWwzd1NudFE3ZUxTSFpCU0hzcjZRRW9TMjVmbWRYMnhuTytaQkN3PT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.2%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUZBdmtEVzNKdnNIcU5sY0R3R1RIdWpIS0Z6b295dkkyWHM4NFJMSk9hWDZnVXcxeUhEQkpDaG93bWN1N1pFQ3BGWVlKYnJDRVRNR0ZPZlVoKzZFZlFNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NzIyMjY3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negp3UzNTQTJCYUpGdFhSc2x3Uk9TS2xNUzduYmNTOFhvNkw3am51Q05DWmdXSEoxVC9qbSswdUtVUWx4c3Fuc0d6ZERpRGJuMWRYSDB5NEllMEQ4K2NDUT09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.2%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9Ub0dOVlRCRnlMOGJhbTBTNVdBRUd6bDBUdEZtQ3M5M1ljY1N4UTYvS3FHMFhrR1Z1T2x3bUFyY0lheDVJM05Cd2VtdHphVlIwbXZCQnk5elpJK0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NzIyMjY3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6Ck1kOFp1SFFxOTIzSHk4bmZoY2E0bVJIMHcyaUVrUkhpK1BBMlNjNDFNbjU5eUdUdmxZNmhvaHVCMGFFNVVCTm42d29SSWlSYno2ZHZuVGVJODlOREJ3PT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.2%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNU9acVFQK1Q5S0VsYUM3NGN3TE1heDVyaGVWK3J1ZEhDaVd0QjhWZXcvV1crNEg2a0VDVEVwRFlDdFAreUtKOURtbVdXTUNqMnF5RnlzbkVabjhKcmdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NzIyMjY3CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKYll6OEtmVUpEYStxNzlqYksyM1J4M2lsa01vNjE3Z0Ztck9FRHlibnllRHAyb2VqdWNDWjBraVQwdmlmRS9vaXZqaDNMMHVQdzlRTDlFbTJxRUNvQWc9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.2%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    },
+    {
+      "version": "0.1.1",
+      "platforms": {
+        "linux": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUZkcGNVNXJPRzFVZkFYTnRsNHFZT2tJdndJTzRLSTNsNjluZy9Sb0U2SENURTY1bnRqdjZ2Y2JZZkVwOXhtMFJLcUVFRGxZdnlGYy90emZqNHlYSFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NjkxODY1CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC1hYXJjaDY0LnRhci5negprTkxvcVJ1RWVoc1dHejJmeWl1OWJNZmErbHZWV3hSWnBHY092ZEdRY3VXNDJNdk5ZazhQTzM1TjAzOHJ4R1lCWFZscXQwNWh1Wm1rdDRWVGJMRWxCZz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.1%2Flinux%2Faarch64%2Fhanafubuki-launcher-linux-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUZHbmF3NmJqYnlIS2FkSzVOWUFLVyt4ek40bFcyZXhpTEhTNW5GT1BicGhhVlIwUWFRRFMwTnNGZ09TRmIySUI5eTlUUDhMT3QzU21lVlJ3UXFQS2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NjkxODY1CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1saW51eC14ODZfNjQudGFyLmd6ClhJUW13ME9yTyt4Y1ozQmI0cVlFVXZXdlVXbWtPR0xvV01maEd4ajlCVmZxNlNrNW1yYmtWaWFnSWs1U0t5OVpURFJUTWNkZ0cvakxDc0ppNGs0d0NBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.1%2Flinux%2Fx86_64%2Fhanafubuki-launcher-linux-x86_64.tar.gz"
+          }
+        },
+        "macos": {
+          "aarch64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUZnVUtCK3B5enhpalQ0UjdBKy9EWUc3bTkyb2tXNDVOa0lZeFVNUUNFN3JiQWlaT0tsclorRXJoUHNPWUl2L3ErTFhFK2VXbWNBdENacWVsQW8rMFF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NjkxODY0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy1hYXJjaDY0LnRhci5negpKVi9XVXNjT0IxSnZaS3F2ejZtVjFvVU0wQVV0dklVbWRqUUg3a25zTlBQbjAxdWhlbU9RTHZkbjlNNGRWRFBwUmVWWGxwRm1ydGI2TVZlZTk3bUlDdz09Cg==",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.1%2Fmacos%2Faarch64%2Fhanafubuki-launcher-macos-aarch64.tar.gz"
+          },
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUpoOXQyMmZUdm9sendvVEkzMW5lbGh6QWFFRWhPNkY5ZWV5SXJRRTUrMktvalZhSU5CVURyVS84MkRrK0greGZMN3loR01wcllZS2ptY09RQUE5MEFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NjkxODY0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci1tYWNvcy14ODZfNjQudGFyLmd6Ck0reVMvdDJjakIycDFTR1luZEE5dU5DY2Nrb3BpSnBoN2lFaUdNajdOMHdyTTJHcVcwbkNDYSt5bkh1YnNrVGdGT0RHZFlxNk50T0ZtNHQ3cmY5WkJBPT0K",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.1%2Fmacos%2Fx86_64%2Fhanafubuki-launcher-macos-x86_64.tar.gz"
+          }
+        },
+        "windows": {
+          "x86_64": {
+            "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRVXZqSitnNmtKNUs3ZnphMEhsN1N3UFR3dG9talE0Ylg5cnZJQWl0eTRaVVBORHlwVCtiTlVSU3o1aE9lV2RDNmRpbkxHL2ZseDVodEc2aFZmVVo5OVF6SEJrbWpTY1FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzg2NjkxODY0CWZpbGU6aGFuYWZ1YnVraS1sYXVuY2hlci13aW5kb3dzLXg4Nl82NC56aXAKcXh5S055SUV2c0RJQTZWNUdsR21sQTE2S0lNUGhMWmkvMW1sM0hCSFBHd0ViVkhtblJsa05Ocjg4YmhKWko2ZktJUWh6MlJPZEZhUGYybEdaSCt6QlE9PQo=",
+            "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki-launcher%2Freleases%2F0.1.1%2Fwindows%2Fx86_64%2Fhanafubuki-launcher-windows-x86_64.zip"
+          }
+        }
+      }
+    }
+  ]
+}

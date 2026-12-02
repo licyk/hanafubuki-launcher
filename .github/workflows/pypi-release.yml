@@ -1,0 +1,72 @@
+# Publishes the Python CLI under python/ to PyPI as `hanafubuki`.
+#
+# A push to main that changes python/hanafubuki/version.py is a release: the version in that
+# file is the one published (pyproject.toml reads it), so bumping it is the release act. The
+# checks run first, so a version bump that breaks the package is not uploaded. PyPI refuses a
+# version it already has, and `--skip-existing` turns that refusal into a no-op: a re-run after
+# a release that partly succeeded does not fail.
+name: PyPI Release
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "python/hanafubuki/version.py"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Never two uploads of the same ref at once.
+concurrency:
+  group: pypi-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  checks:
+    name: Checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - run: uv sync --directory python
+      - run: uv run --directory python ruff check
+      - run: uv run --directory python ruff format --check
+      - run: uv run --directory python ty check
+      - run: uv run --directory python pytest
+
+  release:
+    name: Build and upload
+    needs: checks
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    # A manual run on a branch may build and upload a version already on PyPI; the token is
+    # still required, so a rehearsal without it is not possible here.
+    environment: pypi
+    steps:
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - run: uv sync --directory python
+      - name: Version being released
+        run: uv run --directory python python -c "import hanafubuki; print(hanafubuki.VERSION)"
+      # sdist and wheel, built in isolation like `python -m build` does.
+      - name: Build sdist and wheel
+        run: uv run --directory python python -m build --outdir dist
+      - name: Check the metadata twine will send
+        run: uv run --directory python python -m twine check dist/*
+      - name: Upload to PyPI
+        env:
+          TWINE_USERNAME: __token__
+          TWINE_PASSWORD: ${{ secrets.TWINE_PASSWORD }}
+        run: uv run --directory python python -m twine upload dist/* --skip-existing

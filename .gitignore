@@ -5,3 +5,17 @@
 
 # The clippy step's log, written by CI and by a local run of that step.
 /clippy.log
+
+# What running or checking the Python package under python/ leaves behind. Not anchored to the
+# root: the bytecode caches sit beside their sources, at any depth.
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+uv.lock
+
+# What `python -m build` writes under python/.
+/python/dist/
+/python/build/

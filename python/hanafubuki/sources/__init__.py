@@ -1,0 +1,87 @@
+"""数据源层：下载源定义、HTTP 访问与清单解析"""
+
+from hanafubuki.sources.catalog import parse_release_catalog
+from hanafubuki.sources.definitions import (
+    DEFAULT_SOURCE,
+    DOWNLOAD_SOURCES,
+    LAUNCHER_SOURCES,
+    DownloadSource,
+    canonical_source_name,
+    source_names,
+)
+from hanafubuki.sources.exceptions import (
+    ArtifactUnavailableError,
+    CatalogUnavailableError,
+    ManifestError,
+    ManifestFormatError,
+    ManifestUnavailableError,
+    SourceError,
+)
+from hanafubuki.sources.http import (
+    HttpError,
+    HttpResponse,
+    configure_network,
+    current_opener,
+    current_proxy,
+    fetch_json,
+    fetch_text,
+    http_request,
+    proxy_handler_for,
+    reset_network,
+)
+from hanafubuki.sources.latest import (
+    LauncherCatalog,
+    parse_latest_manifest,
+    parse_launcher_catalog,
+    parse_launcher_manifest,
+)
+from hanafubuki.sources.resolver import (
+    ResolvedDownload,
+    ResolvedLauncher,
+    resolve_installer,
+    resolve_launcher,
+    resolve_launcher_catalog,
+    resolve_launcher_manifest,
+    resolve_launcher_version,
+    resolve_release_catalog,
+    resolve_version,
+)
+
+__all__ = [
+    "DEFAULT_SOURCE",
+    "DOWNLOAD_SOURCES",
+    "LAUNCHER_SOURCES",
+    "ArtifactUnavailableError",
+    "CatalogUnavailableError",
+    "DownloadSource",
+    "HttpError",
+    "HttpResponse",
+    "LauncherCatalog",
+    "ManifestError",
+    "ManifestFormatError",
+    "ManifestUnavailableError",
+    "ResolvedDownload",
+    "ResolvedLauncher",
+    "SourceError",
+    "canonical_source_name",
+    "configure_network",
+    "current_opener",
+    "current_proxy",
+    "fetch_json",
+    "fetch_text",
+    "http_request",
+    "parse_latest_manifest",
+    "parse_launcher_catalog",
+    "parse_launcher_manifest",
+    "parse_release_catalog",
+    "proxy_handler_for",
+    "reset_network",
+    "resolve_installer",
+    "resolve_launcher",
+    "resolve_launcher_catalog",
+    "resolve_launcher_manifest",
+    "resolve_launcher_version",
+    "resolve_release_catalog",
+    "resolve_version",
+    "source_names",
+]

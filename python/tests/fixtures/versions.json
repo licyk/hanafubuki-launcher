@@ -1,0 +1,3715 @@
+{
+  "schemaVersion": 1,
+  "product": {
+    "name": "Hanafubuki",
+    "identifier": "org.licyk.hanafubuki"
+  },
+  "versions": [
+    {
+      "version": "0.4.25",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.25-linux-aarch64.AppImage",
+          "size": 133691912,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Flinux%2Faarch64%2FHanafubuki-0.4.25-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.25-linux-aarch64.deb",
+          "size": 64943030,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Flinux%2Faarch64%2FHanafubuki-0.4.25-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.25-linux-aarch64.rpm",
+          "size": 64993722,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Flinux%2Faarch64%2FHanafubuki-0.4.25-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.25-linux-x86_64.AppImage",
+          "size": 132246008,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Flinux%2Fx86_64%2FHanafubuki-0.4.25-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.25-linux-x86_64.deb",
+          "size": 59850196,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Flinux%2Fx86_64%2FHanafubuki-0.4.25-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.25-linux-x86_64.rpm",
+          "size": 59899716,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Flinux%2Fx86_64%2FHanafubuki-0.4.25-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.25-macos-aarch64.app.tar.gz",
+          "size": 54974373,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Fmacos%2Faarch64%2FHanafubuki-0.4.25-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.25-macos-aarch64.dmg",
+          "size": 54359879,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Fmacos%2Faarch64%2FHanafubuki-0.4.25-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.25-macos-x86_64.app.tar.gz",
+          "size": 58648491,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Fmacos%2Fx86_64%2FHanafubuki-0.4.25-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.25-macos-x86_64.dmg",
+          "size": 58554371,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Fmacos%2Fx86_64%2FHanafubuki-0.4.25-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.25-windows-x86_64.msi",
+          "size": 58766192,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Fwindows%2Fx86_64%2FHanafubuki-0.4.25-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.25-windows-x86_64-setup.exe",
+          "size": 41254576,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Fwindows%2Fx86_64%2FHanafubuki-0.4.25-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.25-windows-x86_64-portable.zip",
+          "size": 56497342,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.25%2Fwindows%2Fx86_64%2FHanafubuki-0.4.25-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.24",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.24-linux-aarch64.AppImage",
+          "size": 133700104,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Flinux%2Faarch64%2FHanafubuki-0.4.24-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.24-linux-aarch64.deb",
+          "size": 64942298,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Flinux%2Faarch64%2FHanafubuki-0.4.24-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.24-linux-aarch64.rpm",
+          "size": 64992708,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Flinux%2Faarch64%2FHanafubuki-0.4.24-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.24-linux-x86_64.AppImage",
+          "size": 132229624,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Flinux%2Fx86_64%2FHanafubuki-0.4.24-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.24-linux-x86_64.deb",
+          "size": 59845192,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Flinux%2Fx86_64%2FHanafubuki-0.4.24-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.24-linux-x86_64.rpm",
+          "size": 59897436,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Flinux%2Fx86_64%2FHanafubuki-0.4.24-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.24-macos-aarch64.app.tar.gz",
+          "size": 54971915,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Fmacos%2Faarch64%2FHanafubuki-0.4.24-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.24-macos-aarch64.dmg",
+          "size": 54362603,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Fmacos%2Faarch64%2FHanafubuki-0.4.24-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.24-macos-x86_64.app.tar.gz",
+          "size": 58661134,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Fmacos%2Fx86_64%2FHanafubuki-0.4.24-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.24-macos-x86_64.dmg",
+          "size": 58554417,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Fmacos%2Fx86_64%2FHanafubuki-0.4.24-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.24-windows-x86_64.msi",
+          "size": 58758000,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Fwindows%2Fx86_64%2FHanafubuki-0.4.24-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.24-windows-x86_64-setup.exe",
+          "size": 41229386,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Fwindows%2Fx86_64%2FHanafubuki-0.4.24-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.24-windows-x86_64-portable.zip",
+          "size": 56493151,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.24%2Fwindows%2Fx86_64%2FHanafubuki-0.4.24-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.23",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.23-linux-aarch64.AppImage",
+          "size": 133683720,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Flinux%2Faarch64%2FHanafubuki-0.4.23-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.23-linux-aarch64.deb",
+          "size": 64924196,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Flinux%2Faarch64%2FHanafubuki-0.4.23-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.23-linux-aarch64.rpm",
+          "size": 64973708,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Flinux%2Faarch64%2FHanafubuki-0.4.23-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.23-linux-x86_64.AppImage",
+          "size": 132192760,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Flinux%2Fx86_64%2FHanafubuki-0.4.23-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.23-linux-x86_64.deb",
+          "size": 59840416,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Flinux%2Fx86_64%2FHanafubuki-0.4.23-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.23-linux-x86_64.rpm",
+          "size": 59892992,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Flinux%2Fx86_64%2FHanafubuki-0.4.23-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.23-macos-aarch64.app.tar.gz",
+          "size": 54965859,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Fmacos%2Faarch64%2FHanafubuki-0.4.23-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.23-macos-aarch64.dmg",
+          "size": 54346925,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Fmacos%2Faarch64%2FHanafubuki-0.4.23-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.23-macos-x86_64.app.tar.gz",
+          "size": 58646021,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Fmacos%2Fx86_64%2FHanafubuki-0.4.23-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.23-macos-x86_64.dmg",
+          "size": 58541240,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Fmacos%2Fx86_64%2FHanafubuki-0.4.23-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.23-windows-x86_64.msi",
+          "size": 58753904,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Fwindows%2Fx86_64%2FHanafubuki-0.4.23-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.23-windows-x86_64-setup.exe",
+          "size": 41224180,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Fwindows%2Fx86_64%2FHanafubuki-0.4.23-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.23-windows-x86_64-portable.zip",
+          "size": 56487122,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.23%2Fwindows%2Fx86_64%2FHanafubuki-0.4.23-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.22",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.22-linux-aarch64.AppImage",
+          "size": 133683720,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Flinux%2Faarch64%2FHanafubuki-0.4.22-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.22-linux-aarch64.deb",
+          "size": 64919878,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Flinux%2Faarch64%2FHanafubuki-0.4.22-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.22-linux-aarch64.rpm",
+          "size": 64970989,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Flinux%2Faarch64%2FHanafubuki-0.4.22-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.22-linux-x86_64.AppImage",
+          "size": 132188664,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Flinux%2Fx86_64%2FHanafubuki-0.4.22-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.22-linux-x86_64.deb",
+          "size": 59837440,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Flinux%2Fx86_64%2FHanafubuki-0.4.22-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.22-linux-x86_64.rpm",
+          "size": 59889786,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Flinux%2Fx86_64%2FHanafubuki-0.4.22-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.22-macos-aarch64.app.tar.gz",
+          "size": 54959918,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Fmacos%2Faarch64%2FHanafubuki-0.4.22-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.22-macos-aarch64.dmg",
+          "size": 54350691,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Fmacos%2Faarch64%2FHanafubuki-0.4.22-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.22-macos-x86_64.app.tar.gz",
+          "size": 58646490,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Fmacos%2Fx86_64%2FHanafubuki-0.4.22-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.22-macos-x86_64.dmg",
+          "size": 58541560,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Fmacos%2Fx86_64%2FHanafubuki-0.4.22-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.22-windows-x86_64.msi",
+          "size": 58749808,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Fwindows%2Fx86_64%2FHanafubuki-0.4.22-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.22-windows-x86_64-setup.exe",
+          "size": 41226507,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Fwindows%2Fx86_64%2FHanafubuki-0.4.22-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.22-windows-x86_64-portable.zip",
+          "size": 56487324,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.22%2Fwindows%2Fx86_64%2FHanafubuki-0.4.22-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.21",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.21-linux-aarch64.AppImage",
+          "size": 133704200,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Flinux%2Faarch64%2FHanafubuki-0.4.21-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.21-linux-aarch64.deb",
+          "size": 64942420,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Flinux%2Faarch64%2FHanafubuki-0.4.21-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.21-linux-aarch64.rpm",
+          "size": 64989723,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Flinux%2Faarch64%2FHanafubuki-0.4.21-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.21-linux-x86_64.AppImage",
+          "size": 132168184,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Flinux%2Fx86_64%2FHanafubuki-0.4.21-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.21-linux-x86_64.deb",
+          "size": 59814276,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Flinux%2Fx86_64%2FHanafubuki-0.4.21-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.21-linux-x86_64.rpm",
+          "size": 59864537,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Flinux%2Fx86_64%2FHanafubuki-0.4.21-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.21-macos-aarch64.app.tar.gz",
+          "size": 54943815,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Fmacos%2Faarch64%2FHanafubuki-0.4.21-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.21-macos-aarch64.dmg",
+          "size": 54331755,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Fmacos%2Faarch64%2FHanafubuki-0.4.21-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.21-macos-x86_64.app.tar.gz",
+          "size": 58619452,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Fmacos%2Fx86_64%2FHanafubuki-0.4.21-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.21-macos-x86_64.dmg",
+          "size": 58496624,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Fmacos%2Fx86_64%2FHanafubuki-0.4.21-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.21-windows-x86_64.msi",
+          "size": 58721136,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Fwindows%2Fx86_64%2FHanafubuki-0.4.21-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.21-windows-x86_64-setup.exe",
+          "size": 41204336,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Fwindows%2Fx86_64%2FHanafubuki-0.4.21-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.21-windows-x86_64-portable.zip",
+          "size": 56458395,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.21%2Fwindows%2Fx86_64%2FHanafubuki-0.4.21-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.20",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.20-linux-aarch64.AppImage",
+          "size": 133646856,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Flinux%2Faarch64%2FHanafubuki-0.4.20-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.20-linux-aarch64.deb",
+          "size": 64857334,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Flinux%2Faarch64%2FHanafubuki-0.4.20-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.20-linux-aarch64.rpm",
+          "size": 64901246,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Flinux%2Faarch64%2FHanafubuki-0.4.20-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.20-linux-x86_64.AppImage",
+          "size": 132106744,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Flinux%2Fx86_64%2FHanafubuki-0.4.20-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.20-linux-x86_64.deb",
+          "size": 59727726,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Flinux%2Fx86_64%2FHanafubuki-0.4.20-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.20-linux-x86_64.rpm",
+          "size": 59777273,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Flinux%2Fx86_64%2FHanafubuki-0.4.20-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.20-macos-aarch64.app.tar.gz",
+          "size": 54852651,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Fmacos%2Faarch64%2FHanafubuki-0.4.20-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.20-macos-aarch64.dmg",
+          "size": 54250364,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Fmacos%2Faarch64%2FHanafubuki-0.4.20-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.20-macos-x86_64.app.tar.gz",
+          "size": 58533820,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Fmacos%2Fx86_64%2FHanafubuki-0.4.20-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.20-macos-x86_64.dmg",
+          "size": 58427080,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Fmacos%2Fx86_64%2FHanafubuki-0.4.20-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.20-windows-x86_64.msi",
+          "size": 58635120,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Fwindows%2Fx86_64%2FHanafubuki-0.4.20-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.20-windows-x86_64-setup.exe",
+          "size": 41162151,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Fwindows%2Fx86_64%2FHanafubuki-0.4.20-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.20-windows-x86_64-portable.zip",
+          "size": 56370521,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.20%2Fwindows%2Fx86_64%2FHanafubuki-0.4.20-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.19",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.19-linux-aarch64.AppImage",
+          "size": 133458440,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Flinux%2Faarch64%2FHanafubuki-0.4.19-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.19-linux-aarch64.deb",
+          "size": 64634408,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Flinux%2Faarch64%2FHanafubuki-0.4.19-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.19-linux-aarch64.rpm",
+          "size": 64678828,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Flinux%2Faarch64%2FHanafubuki-0.4.19-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.19-linux-x86_64.AppImage",
+          "size": 132086264,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Flinux%2Fx86_64%2FHanafubuki-0.4.19-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.19-linux-x86_64.deb",
+          "size": 59677784,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Flinux%2Fx86_64%2FHanafubuki-0.4.19-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.19-linux-x86_64.rpm",
+          "size": 59724207,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Flinux%2Fx86_64%2FHanafubuki-0.4.19-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.19-macos-aarch64.app.tar.gz",
+          "size": 54806003,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Fmacos%2Faarch64%2FHanafubuki-0.4.19-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.19-macos-aarch64.dmg",
+          "size": 54210518,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Fmacos%2Faarch64%2FHanafubuki-0.4.19-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.19-macos-x86_64.app.tar.gz",
+          "size": 58476307,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Fmacos%2Fx86_64%2FHanafubuki-0.4.19-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.19-macos-x86_64.dmg",
+          "size": 58376136,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Fmacos%2Fx86_64%2FHanafubuki-0.4.19-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.19-windows-x86_64.msi",
+          "size": 58565488,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Fwindows%2Fx86_64%2FHanafubuki-0.4.19-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.19-windows-x86_64-setup.exe",
+          "size": 41117950,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Fwindows%2Fx86_64%2FHanafubuki-0.4.19-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.19-windows-x86_64-portable.zip",
+          "size": 56299049,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.19%2Fwindows%2Fx86_64%2FHanafubuki-0.4.19-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.17",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.17-linux-aarch64.AppImage",
+          "size": 133274120,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Flinux%2Faarch64%2FHanafubuki-0.4.17-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.17-linux-aarch64.deb",
+          "size": 64452400,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Flinux%2Faarch64%2FHanafubuki-0.4.17-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.17-linux-aarch64.rpm",
+          "size": 64503340,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Flinux%2Faarch64%2FHanafubuki-0.4.17-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.17-linux-x86_64.AppImage",
+          "size": 131918328,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Flinux%2Fx86_64%2FHanafubuki-0.4.17-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.17-linux-x86_64.deb",
+          "size": 59490636,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Flinux%2Fx86_64%2FHanafubuki-0.4.17-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.17-linux-x86_64.rpm",
+          "size": 59534166,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Flinux%2Fx86_64%2FHanafubuki-0.4.17-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.17-macos-aarch64.app.tar.gz",
+          "size": 54626141,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Fmacos%2Faarch64%2FHanafubuki-0.4.17-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.17-macos-aarch64.dmg",
+          "size": 54010098,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Fmacos%2Faarch64%2FHanafubuki-0.4.17-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.17-macos-x86_64.app.tar.gz",
+          "size": 58288855,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Fmacos%2Fx86_64%2FHanafubuki-0.4.17-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.17-macos-x86_64.dmg",
+          "size": 58194599,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Fmacos%2Fx86_64%2FHanafubuki-0.4.17-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.17-windows-x86_64.msi",
+          "size": 58380620,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Fwindows%2Fx86_64%2FHanafubuki-0.4.17-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.17-windows-x86_64-setup.exe",
+          "size": 41008150,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Fwindows%2Fx86_64%2FHanafubuki-0.4.17-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.17-windows-x86_64-portable.zip",
+          "size": 56120080,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.17%2Fwindows%2Fx86_64%2FHanafubuki-0.4.17-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.16",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.16-linux-aarch64.AppImage",
+          "size": 133073416,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Flinux%2Faarch64%2FHanafubuki-0.4.16-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.16-linux-aarch64.deb",
+          "size": 64255706,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Flinux%2Faarch64%2FHanafubuki-0.4.16-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.16-linux-aarch64.rpm",
+          "size": 64305182,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Flinux%2Faarch64%2FHanafubuki-0.4.16-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.16-linux-x86_64.AppImage",
+          "size": 131713528,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Flinux%2Fx86_64%2FHanafubuki-0.4.16-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.16-linux-x86_64.deb",
+          "size": 59283264,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Flinux%2Fx86_64%2FHanafubuki-0.4.16-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.16-linux-x86_64.rpm",
+          "size": 59330019,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Flinux%2Fx86_64%2FHanafubuki-0.4.16-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.16-macos-aarch64.app.tar.gz",
+          "size": 54416986,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Fmacos%2Faarch64%2FHanafubuki-0.4.16-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.16-macos-aarch64.dmg",
+          "size": 53808320,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Fmacos%2Faarch64%2FHanafubuki-0.4.16-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.16-macos-x86_64.app.tar.gz",
+          "size": 58083221,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Fmacos%2Fx86_64%2FHanafubuki-0.4.16-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.16-macos-x86_64.dmg",
+          "size": 57992298,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Fmacos%2Fx86_64%2FHanafubuki-0.4.16-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.16-windows-x86_64.msi",
+          "size": 58163532,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Fwindows%2Fx86_64%2FHanafubuki-0.4.16-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.16-windows-x86_64-setup.exe",
+          "size": 40850818,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Fwindows%2Fx86_64%2FHanafubuki-0.4.16-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.16-windows-x86_64-portable.zip",
+          "size": 55902700,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.16%2Fwindows%2Fx86_64%2FHanafubuki-0.4.16-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.15",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.15-linux-aarch64.AppImage",
+          "size": 127207944,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Flinux%2Faarch64%2FHanafubuki-0.4.15-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.15-linux-aarch64.deb",
+          "size": 56916490,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Flinux%2Faarch64%2FHanafubuki-0.4.15-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.15-linux-aarch64.rpm",
+          "size": 56952571,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Flinux%2Faarch64%2FHanafubuki-0.4.15-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.15-linux-x86_64.AppImage",
+          "size": 130025976,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Flinux%2Fx86_64%2FHanafubuki-0.4.15-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.15-linux-x86_64.deb",
+          "size": 57372472,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Flinux%2Fx86_64%2FHanafubuki-0.4.15-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.15-linux-x86_64.rpm",
+          "size": 57411446,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Flinux%2Fx86_64%2FHanafubuki-0.4.15-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.15-macos-aarch64.app.tar.gz",
+          "size": 53013535,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Fmacos%2Faarch64%2FHanafubuki-0.4.15-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.15-macos-aarch64.dmg",
+          "size": 52447093,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Fmacos%2Faarch64%2FHanafubuki-0.4.15-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.15-macos-x86_64.app.tar.gz",
+          "size": 56256580,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Fmacos%2Fx86_64%2FHanafubuki-0.4.15-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.15-macos-x86_64.dmg",
+          "size": 56202946,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Fmacos%2Fx86_64%2FHanafubuki-0.4.15-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.15-windows-x86_64.msi",
+          "size": 56136320,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Fwindows%2Fx86_64%2FHanafubuki-0.4.15-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.15-windows-x86_64-setup.exe",
+          "size": 39479172,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Fwindows%2Fx86_64%2FHanafubuki-0.4.15-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.15-windows-x86_64-portable.zip",
+          "size": 53848480,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.15%2Fwindows%2Fx86_64%2FHanafubuki-0.4.15-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.14",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.14-linux-aarch64.AppImage",
+          "size": 127199752,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Flinux%2Faarch64%2FHanafubuki-0.4.14-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.14-linux-aarch64.deb",
+          "size": 56916808,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Flinux%2Faarch64%2FHanafubuki-0.4.14-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.14-linux-aarch64.rpm",
+          "size": 56951828,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Flinux%2Faarch64%2FHanafubuki-0.4.14-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.14-linux-x86_64.AppImage",
+          "size": 130030072,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Flinux%2Fx86_64%2FHanafubuki-0.4.14-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.14-linux-x86_64.deb",
+          "size": 57376214,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Flinux%2Fx86_64%2FHanafubuki-0.4.14-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.14-linux-x86_64.rpm",
+          "size": 57412480,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Flinux%2Fx86_64%2FHanafubuki-0.4.14-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.14-macos-aarch64.app.tar.gz",
+          "size": 53011183,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Fmacos%2Faarch64%2FHanafubuki-0.4.14-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.14-macos-aarch64.dmg",
+          "size": 52446574,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Fmacos%2Faarch64%2FHanafubuki-0.4.14-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.14-macos-x86_64.app.tar.gz",
+          "size": 56255106,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Fmacos%2Fx86_64%2FHanafubuki-0.4.14-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.14-macos-x86_64.dmg",
+          "size": 56198482,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Fmacos%2Fx86_64%2FHanafubuki-0.4.14-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.14-windows-x86_64.msi",
+          "size": 56128128,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Fwindows%2Fx86_64%2FHanafubuki-0.4.14-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.14-windows-x86_64-setup.exe",
+          "size": 39466071,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Fwindows%2Fx86_64%2FHanafubuki-0.4.14-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.14-windows-x86_64-portable.zip",
+          "size": 53844838,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.14%2Fwindows%2Fx86_64%2FHanafubuki-0.4.14-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.13",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.13-linux-aarch64.AppImage",
+          "size": 127195656,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Flinux%2Faarch64%2FHanafubuki-0.4.13-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.13-linux-aarch64.deb",
+          "size": 56913146,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Flinux%2Faarch64%2FHanafubuki-0.4.13-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.13-linux-aarch64.rpm",
+          "size": 56948245,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Flinux%2Faarch64%2FHanafubuki-0.4.13-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.13-linux-x86_64.AppImage",
+          "size": 130042360,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Flinux%2Fx86_64%2FHanafubuki-0.4.13-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.13-linux-x86_64.deb",
+          "size": 57373466,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Flinux%2Fx86_64%2FHanafubuki-0.4.13-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.13-linux-x86_64.rpm",
+          "size": 57406477,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Flinux%2Fx86_64%2FHanafubuki-0.4.13-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.13-macos-aarch64.app.tar.gz",
+          "size": 53005708,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Fmacos%2Faarch64%2FHanafubuki-0.4.13-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.13-macos-aarch64.dmg",
+          "size": 52441593,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Fmacos%2Faarch64%2FHanafubuki-0.4.13-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.13-macos-x86_64.app.tar.gz",
+          "size": 56249430,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Fmacos%2Fx86_64%2FHanafubuki-0.4.13-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.13-macos-x86_64.dmg",
+          "size": 56200689,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Fmacos%2Fx86_64%2FHanafubuki-0.4.13-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.13-windows-x86_64.msi",
+          "size": 56124032,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Fwindows%2Fx86_64%2FHanafubuki-0.4.13-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.13-windows-x86_64-setup.exe",
+          "size": 39494690,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Fwindows%2Fx86_64%2FHanafubuki-0.4.13-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.13-windows-x86_64-portable.zip",
+          "size": 53840394,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.13%2Fwindows%2Fx86_64%2FHanafubuki-0.4.13-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.12",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.12-linux-aarch64.AppImage",
+          "size": 127183368,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Flinux%2Faarch64%2FHanafubuki-0.4.12-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.12-linux-aarch64.deb",
+          "size": 56865442,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Flinux%2Faarch64%2FHanafubuki-0.4.12-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.12-linux-aarch64.rpm",
+          "size": 56896646,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Flinux%2Faarch64%2FHanafubuki-0.4.12-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.12-linux-x86_64.AppImage",
+          "size": 129976824,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Flinux%2Fx86_64%2FHanafubuki-0.4.12-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.12-linux-x86_64.deb",
+          "size": 57320312,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Flinux%2Fx86_64%2FHanafubuki-0.4.12-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.12-linux-x86_64.rpm",
+          "size": 57356992,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Flinux%2Fx86_64%2FHanafubuki-0.4.12-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.12-macos-aarch64.app.tar.gz",
+          "size": 52961203,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Fmacos%2Faarch64%2FHanafubuki-0.4.12-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.12-macos-aarch64.dmg",
+          "size": 52397587,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Fmacos%2Faarch64%2FHanafubuki-0.4.12-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.12-macos-x86_64.app.tar.gz",
+          "size": 56204635,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Fmacos%2Fx86_64%2FHanafubuki-0.4.12-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.12-macos-x86_64.dmg",
+          "size": 56158233,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Fmacos%2Fx86_64%2FHanafubuki-0.4.12-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.12-windows-x86_64.msi",
+          "size": 56058496,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Fwindows%2Fx86_64%2FHanafubuki-0.4.12-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.12-windows-x86_64-setup.exe",
+          "size": 39423994,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Fwindows%2Fx86_64%2FHanafubuki-0.4.12-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.12-windows-x86_64-portable.zip",
+          "size": 53778526,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.12%2Fwindows%2Fx86_64%2FHanafubuki-0.4.12-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.10",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.10-linux-aarch64.AppImage",
+          "size": 126806536,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Flinux%2Faarch64%2FHanafubuki-0.4.10-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.10-linux-aarch64.deb",
+          "size": 56425708,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Flinux%2Faarch64%2FHanafubuki-0.4.10-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.10-linux-aarch64.rpm",
+          "size": 56458778,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Flinux%2Faarch64%2FHanafubuki-0.4.10-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.10-linux-x86_64.AppImage",
+          "size": 129595896,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Flinux%2Fx86_64%2FHanafubuki-0.4.10-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.10-linux-x86_64.deb",
+          "size": 56875036,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Flinux%2Fx86_64%2FHanafubuki-0.4.10-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.10-linux-x86_64.rpm",
+          "size": 56909800,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Flinux%2Fx86_64%2FHanafubuki-0.4.10-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.10-macos-aarch64.app.tar.gz",
+          "size": 52535867,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Fmacos%2Faarch64%2FHanafubuki-0.4.10-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.10-macos-aarch64.dmg",
+          "size": 51986112,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Fmacos%2Faarch64%2FHanafubuki-0.4.10-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.10-macos-x86_64.app.tar.gz",
+          "size": 55775545,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Fmacos%2Fx86_64%2FHanafubuki-0.4.10-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.10-macos-x86_64.dmg",
+          "size": 55740119,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Fmacos%2Fx86_64%2FHanafubuki-0.4.10-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.10-windows-x86_64.msi",
+          "size": 55578476,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Fwindows%2Fx86_64%2FHanafubuki-0.4.10-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.10-windows-x86_64-setup.exe",
+          "size": 39141457,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Fwindows%2Fx86_64%2FHanafubuki-0.4.10-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.10-windows-x86_64-portable.zip",
+          "size": 53347535,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.10%2Fwindows%2Fx86_64%2FHanafubuki-0.4.10-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.9",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.9-linux-aarch64.AppImage",
+          "size": 126609928,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Flinux%2Faarch64%2FHanafubuki-0.4.9-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.9-linux-aarch64.deb",
+          "size": 56272272,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Flinux%2Faarch64%2FHanafubuki-0.4.9-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.9-linux-aarch64.rpm",
+          "size": 56303043,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Flinux%2Faarch64%2FHanafubuki-0.4.9-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.9-linux-x86_64.AppImage",
+          "size": 129464824,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Flinux%2Fx86_64%2FHanafubuki-0.4.9-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.9-linux-x86_64.deb",
+          "size": 56718400,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Flinux%2Fx86_64%2FHanafubuki-0.4.9-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.9-linux-x86_64.rpm",
+          "size": 56755670,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Flinux%2Fx86_64%2FHanafubuki-0.4.9-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.9-macos-aarch64.app.tar.gz",
+          "size": 52378780,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Fmacos%2Faarch64%2FHanafubuki-0.4.9-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.9-macos-aarch64.dmg",
+          "size": 51837948,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Fmacos%2Faarch64%2FHanafubuki-0.4.9-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.9-macos-x86_64.app.tar.gz",
+          "size": 55615514,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Fmacos%2Fx86_64%2FHanafubuki-0.4.9-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.9-macos-x86_64.dmg",
+          "size": 55578631,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Fmacos%2Fx86_64%2FHanafubuki-0.4.9-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.9-windows-x86_64.msi",
+          "size": 55414634,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Fwindows%2Fx86_64%2FHanafubuki-0.4.9-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.9-windows-x86_64-setup.exe",
+          "size": 38949413,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Fwindows%2Fx86_64%2FHanafubuki-0.4.9-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.9-windows-x86_64-portable.zip",
+          "size": 53189076,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.9%2Fwindows%2Fx86_64%2FHanafubuki-0.4.9-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.8",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.8-linux-aarch64.AppImage",
+          "size": 126601736,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Flinux%2Faarch64%2FHanafubuki-0.4.8-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.8-linux-aarch64.deb",
+          "size": 56271790,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Flinux%2Faarch64%2FHanafubuki-0.4.8-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.8-linux-aarch64.rpm",
+          "size": 56304340,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Flinux%2Faarch64%2FHanafubuki-0.4.8-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.8-linux-x86_64.AppImage",
+          "size": 129452536,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Flinux%2Fx86_64%2FHanafubuki-0.4.8-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.8-linux-x86_64.deb",
+          "size": 56718102,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Flinux%2Fx86_64%2FHanafubuki-0.4.8-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.8-linux-x86_64.rpm",
+          "size": 56752786,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Flinux%2Fx86_64%2FHanafubuki-0.4.8-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.8-macos-aarch64.app.tar.gz",
+          "size": 52378536,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Fmacos%2Faarch64%2FHanafubuki-0.4.8-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.8-macos-aarch64.dmg",
+          "size": 51837479,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Fmacos%2Faarch64%2FHanafubuki-0.4.8-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.8-macos-x86_64.app.tar.gz",
+          "size": 55609664,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Fmacos%2Fx86_64%2FHanafubuki-0.4.8-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.8-macos-x86_64.dmg",
+          "size": 55579281,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Fmacos%2Fx86_64%2FHanafubuki-0.4.8-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.8-windows-x86_64.msi",
+          "size": 55414634,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Fwindows%2Fx86_64%2FHanafubuki-0.4.8-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.8-windows-x86_64-setup.exe",
+          "size": 38950665,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Fwindows%2Fx86_64%2FHanafubuki-0.4.8-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.8-windows-x86_64-portable.zip",
+          "size": 53188613,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.8%2Fwindows%2Fx86_64%2FHanafubuki-0.4.8-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.7",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.7-linux-aarch64.AppImage",
+          "size": 126343688,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Flinux%2Faarch64%2FHanafubuki-0.4.7-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.7-linux-aarch64.deb",
+          "size": 55956406,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Flinux%2Faarch64%2FHanafubuki-0.4.7-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.7-linux-aarch64.rpm",
+          "size": 55985667,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Flinux%2Faarch64%2FHanafubuki-0.4.7-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.7-linux-x86_64.AppImage",
+          "size": 129145336,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Flinux%2Fx86_64%2FHanafubuki-0.4.7-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.7-linux-x86_64.deb",
+          "size": 56378174,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Flinux%2Fx86_64%2FHanafubuki-0.4.7-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.7-linux-x86_64.rpm",
+          "size": 56415099,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Flinux%2Fx86_64%2FHanafubuki-0.4.7-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.7-macos-aarch64.app.tar.gz",
+          "size": 52072978,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Fmacos%2Faarch64%2FHanafubuki-0.4.7-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.7-macos-aarch64.dmg",
+          "size": 51536943,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Fmacos%2Faarch64%2FHanafubuki-0.4.7-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.7-macos-x86_64.app.tar.gz",
+          "size": 55280130,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Fmacos%2Fx86_64%2FHanafubuki-0.4.7-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.7-macos-x86_64.dmg",
+          "size": 55241803,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Fmacos%2Fx86_64%2FHanafubuki-0.4.7-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.7-windows-x86_64.msi",
+          "size": 55041898,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Fwindows%2Fx86_64%2FHanafubuki-0.4.7-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.7-windows-x86_64-setup.exe",
+          "size": 38696438,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Fwindows%2Fx86_64%2FHanafubuki-0.4.7-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.7-windows-x86_64-portable.zip",
+          "size": 52810312,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.7%2Fwindows%2Fx86_64%2FHanafubuki-0.4.7-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.6",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.6-linux-aarch64.AppImage",
+          "size": 126343688,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Flinux%2Faarch64%2FHanafubuki-0.4.6-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.6-linux-aarch64.deb",
+          "size": 55950282,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Flinux%2Faarch64%2FHanafubuki-0.4.6-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.6-linux-aarch64.rpm",
+          "size": 55981718,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Flinux%2Faarch64%2FHanafubuki-0.4.6-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.6-linux-x86_64.AppImage",
+          "size": 129128952,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Flinux%2Fx86_64%2FHanafubuki-0.4.6-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.6-linux-x86_64.deb",
+          "size": 56375224,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Flinux%2Fx86_64%2FHanafubuki-0.4.6-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.6-linux-x86_64.rpm",
+          "size": 56409966,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Flinux%2Fx86_64%2FHanafubuki-0.4.6-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.6-macos-aarch64.app.tar.gz",
+          "size": 52070613,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Fmacos%2Faarch64%2FHanafubuki-0.4.6-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.6-macos-aarch64.dmg",
+          "size": 51541208,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Fmacos%2Faarch64%2FHanafubuki-0.4.6-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.6-macos-x86_64.app.tar.gz",
+          "size": 55271750,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Fmacos%2Fx86_64%2FHanafubuki-0.4.6-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.6-macos-x86_64.dmg",
+          "size": 55244160,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Fmacos%2Fx86_64%2FHanafubuki-0.4.6-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.6-windows-x86_64.msi",
+          "size": 55045854,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Fwindows%2Fx86_64%2FHanafubuki-0.4.6-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.6-windows-x86_64-setup.exe",
+          "size": 38682207,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Fwindows%2Fx86_64%2FHanafubuki-0.4.6-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.6-windows-x86_64-portable.zip",
+          "size": 52813506,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.6%2Fwindows%2Fx86_64%2FHanafubuki-0.4.6-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.5",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.5-linux-aarch64.AppImage",
+          "size": 126343688,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Flinux%2Faarch64%2FHanafubuki-0.4.5-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.5-linux-aarch64.deb",
+          "size": 55950258,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Flinux%2Faarch64%2FHanafubuki-0.4.5-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.5-linux-aarch64.rpm",
+          "size": 55981731,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Flinux%2Faarch64%2FHanafubuki-0.4.5-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.5-linux-x86_64.AppImage",
+          "size": 129133048,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Flinux%2Fx86_64%2FHanafubuki-0.4.5-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.5-linux-x86_64.deb",
+          "size": 56377290,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Flinux%2Fx86_64%2FHanafubuki-0.4.5-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.5-linux-x86_64.rpm",
+          "size": 56411339,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Flinux%2Fx86_64%2FHanafubuki-0.4.5-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.5-macos-aarch64.app.tar.gz",
+          "size": 52072348,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Fmacos%2Faarch64%2FHanafubuki-0.4.5-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.5-macos-aarch64.dmg",
+          "size": 51538140,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Fmacos%2Faarch64%2FHanafubuki-0.4.5-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.5-macos-x86_64.app.tar.gz",
+          "size": 55279093,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Fmacos%2Fx86_64%2FHanafubuki-0.4.5-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.5-macos-x86_64.dmg",
+          "size": 55242592,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Fmacos%2Fx86_64%2FHanafubuki-0.4.5-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.5-windows-x86_64.msi",
+          "size": 55041758,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Fwindows%2Fx86_64%2FHanafubuki-0.4.5-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.5-windows-x86_64-setup.exe",
+          "size": 38670728,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Fwindows%2Fx86_64%2FHanafubuki-0.4.5-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.5-windows-x86_64-portable.zip",
+          "size": 52809710,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.5%2Fwindows%2Fx86_64%2FHanafubuki-0.4.5-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.3",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.3-linux-aarch64.AppImage",
+          "size": 126335496,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Flinux%2Faarch64%2FHanafubuki-0.4.3-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.3-linux-aarch64.deb",
+          "size": 55948784,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Flinux%2Faarch64%2FHanafubuki-0.4.3-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.3-linux-aarch64.rpm",
+          "size": 55982868,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Flinux%2Faarch64%2FHanafubuki-0.4.3-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.3-linux-x86_64.AppImage",
+          "size": 129137144,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Flinux%2Fx86_64%2FHanafubuki-0.4.3-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.3-linux-x86_64.deb",
+          "size": 56378612,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Flinux%2Fx86_64%2FHanafubuki-0.4.3-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.3-linux-x86_64.rpm",
+          "size": 56417215,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Flinux%2Fx86_64%2FHanafubuki-0.4.3-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.3-macos-aarch64.app.tar.gz",
+          "size": 52066680,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Fmacos%2Faarch64%2FHanafubuki-0.4.3-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.3-macos-aarch64.dmg",
+          "size": 51537166,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Fmacos%2Faarch64%2FHanafubuki-0.4.3-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.3-macos-x86_64.app.tar.gz",
+          "size": 55279069,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Fmacos%2Fx86_64%2FHanafubuki-0.4.3-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.3-macos-x86_64.dmg",
+          "size": 55234481,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Fmacos%2Fx86_64%2FHanafubuki-0.4.3-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.3-windows-x86_64.msi",
+          "size": 55062238,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Fwindows%2Fx86_64%2FHanafubuki-0.4.3-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.3-windows-x86_64-setup.exe",
+          "size": 38708975,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Fwindows%2Fx86_64%2FHanafubuki-0.4.3-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.3-windows-x86_64-portable.zip",
+          "size": 52818273,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.3%2Fwindows%2Fx86_64%2FHanafubuki-0.4.3-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.4.2",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.2-linux-aarch64.AppImage",
+          "size": 126122504,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Flinux%2Faarch64%2FHanafubuki-0.4.2-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.2-linux-aarch64.deb",
+          "size": 55684610,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Flinux%2Faarch64%2FHanafubuki-0.4.2-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.2-linux-aarch64.rpm",
+          "size": 55721442,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Flinux%2Faarch64%2FHanafubuki-0.4.2-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.4.2-linux-x86_64.AppImage",
+          "size": 128866808,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Flinux%2Fx86_64%2FHanafubuki-0.4.2-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.4.2-linux-x86_64.deb",
+          "size": 56098804,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Flinux%2Fx86_64%2FHanafubuki-0.4.2-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.4.2-linux-x86_64.rpm",
+          "size": 56131508,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Flinux%2Fx86_64%2FHanafubuki-0.4.2-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.2-macos-aarch64.app.tar.gz",
+          "size": 51814763,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Fmacos%2Faarch64%2FHanafubuki-0.4.2-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.2-macos-aarch64.dmg",
+          "size": 51282949,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Fmacos%2Faarch64%2FHanafubuki-0.4.2-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.4.2-macos-x86_64.app.tar.gz",
+          "size": 55003285,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Fmacos%2Fx86_64%2FHanafubuki-0.4.2-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.4.2-macos-x86_64.dmg",
+          "size": 54975188,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Fmacos%2Fx86_64%2FHanafubuki-0.4.2-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.4.2-windows-x86_64.msi",
+          "size": 54750942,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Fwindows%2Fx86_64%2FHanafubuki-0.4.2-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.4.2-windows-x86_64-setup.exe",
+          "size": 38522020,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Fwindows%2Fx86_64%2FHanafubuki-0.4.2-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.4.2-windows-x86_64-portable.zip",
+          "size": 52507779,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.4.2%2Fwindows%2Fx86_64%2FHanafubuki-0.4.2-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.28",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.28-linux-aarch64.AppImage",
+          "size": 103361032,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Flinux%2Faarch64%2FHanafubuki-0.3.28-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.28-linux-aarch64.deb",
+          "size": 29939686,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Flinux%2Faarch64%2FHanafubuki-0.3.28-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.28-linux-aarch64.rpm",
+          "size": 29970684,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Flinux%2Faarch64%2FHanafubuki-0.3.28-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.28-linux-x86_64.AppImage",
+          "size": 104471032,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Flinux%2Fx86_64%2FHanafubuki-0.3.28-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.28-linux-x86_64.deb",
+          "size": 28710666,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Flinux%2Fx86_64%2FHanafubuki-0.3.28-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.28-linux-x86_64.rpm",
+          "size": 28744968,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Flinux%2Fx86_64%2FHanafubuki-0.3.28-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.28-macos-aarch64.app.tar.gz",
+          "size": 26331244,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Fmacos%2Faarch64%2FHanafubuki-0.3.28-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.28-macos-aarch64.dmg",
+          "size": 26833501,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Fmacos%2Faarch64%2FHanafubuki-0.3.28-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.28-macos-x86_64.app.tar.gz",
+          "size": 27948593,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Fmacos%2Fx86_64%2FHanafubuki-0.3.28-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.28-macos-x86_64.dmg",
+          "size": 28661500,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Fmacos%2Fx86_64%2FHanafubuki-0.3.28-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.28-windows-x86_64.msi",
+          "size": 23540434,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Fwindows%2Fx86_64%2FHanafubuki-0.3.28-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.28-windows-x86_64-setup.exe",
+          "size": 17167650,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Fwindows%2Fx86_64%2FHanafubuki-0.3.28-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.28-windows-x86_64-portable.zip",
+          "size": 23352067,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.28%2Fwindows%2Fx86_64%2FHanafubuki-0.3.28-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.27",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.27-linux-aarch64.AppImage",
+          "size": 103352840,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Flinux%2Faarch64%2FHanafubuki-0.3.27-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.27-linux-aarch64.deb",
+          "size": 29934362,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Flinux%2Faarch64%2FHanafubuki-0.3.27-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.27-linux-aarch64.rpm",
+          "size": 29966003,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Flinux%2Faarch64%2FHanafubuki-0.3.27-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.27-linux-x86_64.AppImage",
+          "size": 104462840,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Flinux%2Fx86_64%2FHanafubuki-0.3.27-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.27-linux-x86_64.deb",
+          "size": 28709822,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Flinux%2Fx86_64%2FHanafubuki-0.3.27-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.27-linux-x86_64.rpm",
+          "size": 28744187,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Flinux%2Fx86_64%2FHanafubuki-0.3.27-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.27-macos-aarch64.app.tar.gz",
+          "size": 26330530,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Fmacos%2Faarch64%2FHanafubuki-0.3.27-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.27-macos-aarch64.dmg",
+          "size": 26832195,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Fmacos%2Faarch64%2FHanafubuki-0.3.27-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.27-macos-x86_64.app.tar.gz",
+          "size": 27946134,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Fmacos%2Fx86_64%2FHanafubuki-0.3.27-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.27-macos-x86_64.dmg",
+          "size": 28659154,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Fmacos%2Fx86_64%2FHanafubuki-0.3.27-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.27-windows-x86_64.msi",
+          "size": 23540589,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Fwindows%2Fx86_64%2FHanafubuki-0.3.27-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.27-windows-x86_64-setup.exe",
+          "size": 17163173,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Fwindows%2Fx86_64%2FHanafubuki-0.3.27-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.27-windows-x86_64-portable.zip",
+          "size": 23350294,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.27%2Fwindows%2Fx86_64%2FHanafubuki-0.3.27-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.26",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.26-linux-aarch64.AppImage",
+          "size": 103352840,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Flinux%2Faarch64%2FHanafubuki-0.3.26-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.26-linux-aarch64.deb",
+          "size": 29936006,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Flinux%2Faarch64%2FHanafubuki-0.3.26-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.26-linux-aarch64.rpm",
+          "size": 29968145,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Flinux%2Faarch64%2FHanafubuki-0.3.26-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.26-linux-x86_64.AppImage",
+          "size": 104483320,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Flinux%2Fx86_64%2FHanafubuki-0.3.26-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.26-linux-x86_64.deb",
+          "size": 28711134,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Flinux%2Fx86_64%2FHanafubuki-0.3.26-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.26-linux-x86_64.rpm",
+          "size": 28745964,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Flinux%2Fx86_64%2FHanafubuki-0.3.26-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.26-macos-aarch64.app.tar.gz",
+          "size": 26330682,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Fmacos%2Faarch64%2FHanafubuki-0.3.26-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.26-macos-aarch64.dmg",
+          "size": 26825260,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Fmacos%2Faarch64%2FHanafubuki-0.3.26-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.26-macos-x86_64.app.tar.gz",
+          "size": 27946746,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Fmacos%2Fx86_64%2FHanafubuki-0.3.26-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.26-macos-x86_64.dmg",
+          "size": 28659555,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Fmacos%2Fx86_64%2FHanafubuki-0.3.26-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.26-windows-x86_64.msi",
+          "size": 23544685,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Fwindows%2Fx86_64%2FHanafubuki-0.3.26-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.26-windows-x86_64-setup.exe",
+          "size": 17164311,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Fwindows%2Fx86_64%2FHanafubuki-0.3.26-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.26-windows-x86_64-portable.zip",
+          "size": 23349791,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.26%2Fwindows%2Fx86_64%2FHanafubuki-0.3.26-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.25",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.25-linux-aarch64.AppImage",
+          "size": 103356936,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Flinux%2Faarch64%2FHanafubuki-0.3.25-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.25-linux-aarch64.deb",
+          "size": 29935284,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Flinux%2Faarch64%2FHanafubuki-0.3.25-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.25-linux-aarch64.rpm",
+          "size": 29968177,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Flinux%2Faarch64%2FHanafubuki-0.3.25-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.25-linux-x86_64.AppImage",
+          "size": 104471032,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Flinux%2Fx86_64%2FHanafubuki-0.3.25-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.25-linux-x86_64.deb",
+          "size": 28708864,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Flinux%2Fx86_64%2FHanafubuki-0.3.25-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.25-linux-x86_64.rpm",
+          "size": 28743452,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Flinux%2Fx86_64%2FHanafubuki-0.3.25-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.25-macos-aarch64.app.tar.gz",
+          "size": 26330362,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Fmacos%2Faarch64%2FHanafubuki-0.3.25-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.25-macos-aarch64.dmg",
+          "size": 26824523,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Fmacos%2Faarch64%2FHanafubuki-0.3.25-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.25-macos-x86_64.app.tar.gz",
+          "size": 27945570,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Fmacos%2Fx86_64%2FHanafubuki-0.3.25-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.25-macos-x86_64.dmg",
+          "size": 28659846,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Fmacos%2Fx86_64%2FHanafubuki-0.3.25-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.25-windows-x86_64.msi",
+          "size": 23540589,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Fwindows%2Fx86_64%2FHanafubuki-0.3.25-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.25-windows-x86_64-setup.exe",
+          "size": 17163905,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Fwindows%2Fx86_64%2FHanafubuki-0.3.25-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.25-windows-x86_64-portable.zip",
+          "size": 23348716,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.25%2Fwindows%2Fx86_64%2FHanafubuki-0.3.25-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.24",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.24-linux-aarch64.AppImage",
+          "size": 103352840,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Flinux%2Faarch64%2FHanafubuki-0.3.24-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.24-linux-aarch64.deb",
+          "size": 29934148,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Flinux%2Faarch64%2FHanafubuki-0.3.24-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.24-linux-aarch64.rpm",
+          "size": 29965364,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Flinux%2Faarch64%2FHanafubuki-0.3.24-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.24-linux-x86_64.AppImage",
+          "size": 104479224,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Flinux%2Fx86_64%2FHanafubuki-0.3.24-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.24-linux-x86_64.deb",
+          "size": 28709900,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Flinux%2Fx86_64%2FHanafubuki-0.3.24-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.24-linux-x86_64.rpm",
+          "size": 28743823,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Flinux%2Fx86_64%2FHanafubuki-0.3.24-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.24-macos-aarch64.app.tar.gz",
+          "size": 26329522,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Fmacos%2Faarch64%2FHanafubuki-0.3.24-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.24-macos-aarch64.dmg",
+          "size": 26827341,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Fmacos%2Faarch64%2FHanafubuki-0.3.24-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.24-macos-x86_64.app.tar.gz",
+          "size": 27947319,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Fmacos%2Fx86_64%2FHanafubuki-0.3.24-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.24-macos-x86_64.dmg",
+          "size": 28670035,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Fmacos%2Fx86_64%2FHanafubuki-0.3.24-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.24-windows-x86_64.msi",
+          "size": 23540589,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Fwindows%2Fx86_64%2FHanafubuki-0.3.24-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.24-windows-x86_64-setup.exe",
+          "size": 17161982,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Fwindows%2Fx86_64%2FHanafubuki-0.3.24-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.24-windows-x86_64-portable.zip",
+          "size": 23347944,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.24%2Fwindows%2Fx86_64%2FHanafubuki-0.3.24-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.23",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.23-linux-aarch64.AppImage",
+          "size": 103352840,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Flinux%2Faarch64%2FHanafubuki-0.3.23-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.23-linux-aarch64.deb",
+          "size": 29933238,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Flinux%2Faarch64%2FHanafubuki-0.3.23-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.23-linux-aarch64.rpm",
+          "size": 29961712,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Flinux%2Faarch64%2FHanafubuki-0.3.23-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.23-linux-x86_64.AppImage",
+          "size": 104466936,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Flinux%2Fx86_64%2FHanafubuki-0.3.23-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.23-linux-x86_64.deb",
+          "size": 28702996,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Flinux%2Fx86_64%2FHanafubuki-0.3.23-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.23-linux-x86_64.rpm",
+          "size": 28738815,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Flinux%2Fx86_64%2FHanafubuki-0.3.23-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.23-macos-aarch64.app.tar.gz",
+          "size": 26325170,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Fmacos%2Faarch64%2FHanafubuki-0.3.23-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.23-macos-aarch64.dmg",
+          "size": 26830997,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Fmacos%2Faarch64%2FHanafubuki-0.3.23-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.23-macos-x86_64.app.tar.gz",
+          "size": 27940192,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Fmacos%2Fx86_64%2FHanafubuki-0.3.23-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.23-macos-x86_64.dmg",
+          "size": 28661375,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Fmacos%2Fx86_64%2FHanafubuki-0.3.23-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.23-windows-x86_64.msi",
+          "size": 23532397,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Fwindows%2Fx86_64%2FHanafubuki-0.3.23-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.23-windows-x86_64-setup.exe",
+          "size": 17159102,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Fwindows%2Fx86_64%2FHanafubuki-0.3.23-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.23-windows-x86_64-portable.zip",
+          "size": 23342758,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.23%2Fwindows%2Fx86_64%2FHanafubuki-0.3.23-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.22",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.22-linux-aarch64.AppImage",
+          "size": 103344648,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Flinux%2Faarch64%2FHanafubuki-0.3.22-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.22-linux-aarch64.deb",
+          "size": 29931208,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Flinux%2Faarch64%2FHanafubuki-0.3.22-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.22-linux-aarch64.rpm",
+          "size": 29960812,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Flinux%2Faarch64%2FHanafubuki-0.3.22-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.22-linux-x86_64.AppImage",
+          "size": 104483320,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Flinux%2Fx86_64%2FHanafubuki-0.3.22-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.22-linux-x86_64.deb",
+          "size": 28703490,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Flinux%2Fx86_64%2FHanafubuki-0.3.22-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.22-linux-x86_64.rpm",
+          "size": 28738309,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Flinux%2Fx86_64%2FHanafubuki-0.3.22-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.22-macos-aarch64.app.tar.gz",
+          "size": 26323811,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Fmacos%2Faarch64%2FHanafubuki-0.3.22-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.22-macos-aarch64.dmg",
+          "size": 26827397,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Fmacos%2Faarch64%2FHanafubuki-0.3.22-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.22-macos-x86_64.app.tar.gz",
+          "size": 27942760,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Fmacos%2Fx86_64%2FHanafubuki-0.3.22-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.22-macos-x86_64.dmg",
+          "size": 28665186,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Fmacos%2Fx86_64%2FHanafubuki-0.3.22-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.22-windows-x86_64.msi",
+          "size": 23528301,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Fwindows%2Fx86_64%2FHanafubuki-0.3.22-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.22-windows-x86_64-setup.exe",
+          "size": 17160091,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Fwindows%2Fx86_64%2FHanafubuki-0.3.22-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.22-windows-x86_64-portable.zip",
+          "size": 23343020,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.22%2Fwindows%2Fx86_64%2FHanafubuki-0.3.22-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.21",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.21-linux-aarch64.AppImage",
+          "size": 103332360,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Flinux%2Faarch64%2FHanafubuki-0.3.21-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.21-linux-aarch64.deb",
+          "size": 29924618,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Flinux%2Faarch64%2FHanafubuki-0.3.21-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.21-linux-aarch64.rpm",
+          "size": 29954590,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Flinux%2Faarch64%2FHanafubuki-0.3.21-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.21-linux-x86_64.AppImage",
+          "size": 104446456,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Flinux%2Fx86_64%2FHanafubuki-0.3.21-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.21-linux-x86_64.deb",
+          "size": 28693164,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Flinux%2Fx86_64%2FHanafubuki-0.3.21-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.21-linux-x86_64.rpm",
+          "size": 28731963,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Flinux%2Fx86_64%2FHanafubuki-0.3.21-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.21-macos-aarch64.app.tar.gz",
+          "size": 26318646,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Fmacos%2Faarch64%2FHanafubuki-0.3.21-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.21-macos-aarch64.dmg",
+          "size": 26824316,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Fmacos%2Faarch64%2FHanafubuki-0.3.21-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.21-macos-x86_64.app.tar.gz",
+          "size": 27936193,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Fmacos%2Fx86_64%2FHanafubuki-0.3.21-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.21-macos-x86_64.dmg",
+          "size": 28654122,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Fmacos%2Fx86_64%2FHanafubuki-0.3.21-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.21-windows-x86_64.msi",
+          "size": 23532397,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Fwindows%2Fx86_64%2FHanafubuki-0.3.21-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.21-windows-x86_64-setup.exe",
+          "size": 17155496,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Fwindows%2Fx86_64%2FHanafubuki-0.3.21-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.21-windows-x86_64-portable.zip",
+          "size": 23340817,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.21%2Fwindows%2Fx86_64%2FHanafubuki-0.3.21-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.20",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.20-linux-aarch64.AppImage",
+          "size": 103320072,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Flinux%2Faarch64%2FHanafubuki-0.3.20-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.20-linux-aarch64.deb",
+          "size": 29923854,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Flinux%2Faarch64%2FHanafubuki-0.3.20-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.20-linux-aarch64.rpm",
+          "size": 29953147,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Flinux%2Faarch64%2FHanafubuki-0.3.20-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.20-linux-x86_64.AppImage",
+          "size": 104442360,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Flinux%2Fx86_64%2FHanafubuki-0.3.20-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.20-linux-x86_64.deb",
+          "size": 28693752,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Flinux%2Fx86_64%2FHanafubuki-0.3.20-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.20-linux-x86_64.rpm",
+          "size": 28732656,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Flinux%2Fx86_64%2FHanafubuki-0.3.20-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.20-macos-aarch64.app.tar.gz",
+          "size": 26316269,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Fmacos%2Faarch64%2FHanafubuki-0.3.20-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.20-macos-aarch64.dmg",
+          "size": 26821195,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Fmacos%2Faarch64%2FHanafubuki-0.3.20-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.20-macos-x86_64.app.tar.gz",
+          "size": 27936716,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Fmacos%2Fx86_64%2FHanafubuki-0.3.20-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.20-macos-x86_64.dmg",
+          "size": 28655934,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Fmacos%2Fx86_64%2FHanafubuki-0.3.20-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.20-windows-x86_64.msi",
+          "size": 23536493,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Fwindows%2Fx86_64%2FHanafubuki-0.3.20-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.20-windows-x86_64-setup.exe",
+          "size": 17159121,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Fwindows%2Fx86_64%2FHanafubuki-0.3.20-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.20-windows-x86_64-portable.zip",
+          "size": 23342338,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.20%2Fwindows%2Fx86_64%2FHanafubuki-0.3.20-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.19",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.19-linux-aarch64.AppImage",
+          "size": 102746632,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Flinux%2Faarch64%2FHanafubuki-0.3.19-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.19-linux-aarch64.deb",
+          "size": 29147220,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Flinux%2Faarch64%2FHanafubuki-0.3.19-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.19-linux-aarch64.rpm",
+          "size": 29176490,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Flinux%2Faarch64%2FHanafubuki-0.3.19-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.19-linux-x86_64.AppImage",
+          "size": 104049144,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Flinux%2Fx86_64%2FHanafubuki-0.3.19-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.19-linux-x86_64.deb",
+          "size": 28256846,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Flinux%2Fx86_64%2FHanafubuki-0.3.19-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.19-linux-x86_64.rpm",
+          "size": 28286288,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Flinux%2Fx86_64%2FHanafubuki-0.3.19-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.19-macos-aarch64.app.tar.gz",
+          "size": 25748730,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Fmacos%2Faarch64%2FHanafubuki-0.3.19-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.19-macos-aarch64.dmg",
+          "size": 26269138,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Fmacos%2Faarch64%2FHanafubuki-0.3.19-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.19-macos-x86_64.app.tar.gz",
+          "size": 27284829,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Fmacos%2Fx86_64%2FHanafubuki-0.3.19-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.19-macos-x86_64.dmg",
+          "size": 28019683,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Fmacos%2Fx86_64%2FHanafubuki-0.3.19-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.19-windows-x86_64.msi",
+          "size": 23335789,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Fwindows%2Fx86_64%2FHanafubuki-0.3.19-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.19-windows-x86_64-setup.exe",
+          "size": 17005180,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Fwindows%2Fx86_64%2FHanafubuki-0.3.19-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.19-windows-x86_64-portable.zip",
+          "size": 23139019,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.19%2Fwindows%2Fx86_64%2FHanafubuki-0.3.19-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.18",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.18-linux-aarch64.AppImage",
+          "size": 102758920,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Flinux%2Faarch64%2FHanafubuki-0.3.18-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.18-linux-aarch64.deb",
+          "size": 29135864,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Flinux%2Faarch64%2FHanafubuki-0.3.18-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.18-linux-aarch64.rpm",
+          "size": 29164314,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Flinux%2Faarch64%2FHanafubuki-0.3.18-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.18-linux-x86_64.AppImage",
+          "size": 104049144,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Flinux%2Fx86_64%2FHanafubuki-0.3.18-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.18-linux-x86_64.deb",
+          "size": 28249048,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Flinux%2Fx86_64%2FHanafubuki-0.3.18-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.18-linux-x86_64.rpm",
+          "size": 28277100,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Flinux%2Fx86_64%2FHanafubuki-0.3.18-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.18-macos-aarch64.app.tar.gz",
+          "size": 25744198,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Fmacos%2Faarch64%2FHanafubuki-0.3.18-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.18-macos-aarch64.dmg",
+          "size": 26263317,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Fmacos%2Faarch64%2FHanafubuki-0.3.18-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.18-macos-x86_64.app.tar.gz",
+          "size": 27274009,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Fmacos%2Fx86_64%2FHanafubuki-0.3.18-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.18-macos-x86_64.dmg",
+          "size": 28006827,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Fmacos%2Fx86_64%2FHanafubuki-0.3.18-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.18-windows-x86_64.msi",
+          "size": 23327597,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Fwindows%2Fx86_64%2FHanafubuki-0.3.18-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.18-windows-x86_64-setup.exe",
+          "size": 16998153,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Fwindows%2Fx86_64%2FHanafubuki-0.3.18-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.18-windows-x86_64-portable.zip",
+          "size": 23133138,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.18%2Fwindows%2Fx86_64%2FHanafubuki-0.3.18-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.17",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.17-linux-aarch64.AppImage",
+          "size": 102722056,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Flinux%2Faarch64%2FHanafubuki-0.3.17-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.17-linux-aarch64.deb",
+          "size": 29117622,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Flinux%2Faarch64%2FHanafubuki-0.3.17-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.17-linux-aarch64.rpm",
+          "size": 29145341,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Flinux%2Faarch64%2FHanafubuki-0.3.17-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.17-linux-x86_64.AppImage",
+          "size": 104065528,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Flinux%2Fx86_64%2FHanafubuki-0.3.17-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.17-linux-x86_64.deb",
+          "size": 28231070,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Flinux%2Fx86_64%2FHanafubuki-0.3.17-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.17-linux-x86_64.rpm",
+          "size": 28259758,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Flinux%2Fx86_64%2FHanafubuki-0.3.17-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.17-macos-aarch64.app.tar.gz",
+          "size": 25725247,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Fmacos%2Faarch64%2FHanafubuki-0.3.17-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.17-macos-aarch64.dmg",
+          "size": 26238601,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Fmacos%2Faarch64%2FHanafubuki-0.3.17-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.17-macos-x86_64.app.tar.gz",
+          "size": 27255762,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Fmacos%2Fx86_64%2FHanafubuki-0.3.17-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.17-macos-x86_64.dmg",
+          "size": 27984384,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Fmacos%2Fx86_64%2FHanafubuki-0.3.17-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.17-windows-x86_64.msi",
+          "size": 23311213,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Fwindows%2Fx86_64%2FHanafubuki-0.3.17-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.17-windows-x86_64-setup.exe",
+          "size": 16981745,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Fwindows%2Fx86_64%2FHanafubuki-0.3.17-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.17-windows-x86_64-portable.zip",
+          "size": 23111175,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.17%2Fwindows%2Fx86_64%2FHanafubuki-0.3.17-windows-x86_64-portable.zip"
+        }
+      ]
+    },
+    {
+      "version": "0.3.16",
+      "artifacts": [
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.16-linux-aarch64.AppImage",
+          "size": 102717960,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Flinux%2Faarch64%2FHanafubuki-0.3.16-linux-aarch64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.16-linux-aarch64.deb",
+          "size": 29123936,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Flinux%2Faarch64%2FHanafubuki-0.3.16-linux-aarch64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "aarch64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.16-linux-aarch64.rpm",
+          "size": 29148561,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Flinux%2Faarch64%2FHanafubuki-0.3.16-linux-aarch64.rpm"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "appimage",
+          "filename": "Hanafubuki-0.3.16-linux-x86_64.AppImage",
+          "size": 104061432,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Flinux%2Fx86_64%2FHanafubuki-0.3.16-linux-x86_64.AppImage"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "deb",
+          "filename": "Hanafubuki-0.3.16-linux-x86_64.deb",
+          "size": 28234520,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Flinux%2Fx86_64%2FHanafubuki-0.3.16-linux-x86_64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x86_64",
+          "kind": "rpm",
+          "filename": "Hanafubuki-0.3.16-linux-x86_64.rpm",
+          "size": 28261899,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Flinux%2Fx86_64%2FHanafubuki-0.3.16-linux-x86_64.rpm"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.16-macos-aarch64.app.tar.gz",
+          "size": 25725992,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Fmacos%2Faarch64%2FHanafubuki-0.3.16-macos-aarch64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "aarch64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.16-macos-aarch64.dmg",
+          "size": 26238921,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Fmacos%2Faarch64%2FHanafubuki-0.3.16-macos-aarch64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "app-tar-gz",
+          "filename": "Hanafubuki-0.3.16-macos-x86_64.app.tar.gz",
+          "size": 27257329,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Fmacos%2Fx86_64%2FHanafubuki-0.3.16-macos-x86_64.app.tar.gz"
+        },
+        {
+          "platform": "macos",
+          "arch": "x86_64",
+          "kind": "dmg",
+          "filename": "Hanafubuki-0.3.16-macos-x86_64.dmg",
+          "size": 27985833,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Fmacos%2Fx86_64%2FHanafubuki-0.3.16-macos-x86_64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "msi",
+          "filename": "Hanafubuki-0.3.16-windows-x86_64.msi",
+          "size": 23303021,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Fwindows%2Fx86_64%2FHanafubuki-0.3.16-windows-x86_64.msi"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "nsis",
+          "filename": "Hanafubuki-0.3.16-windows-x86_64-setup.exe",
+          "size": 16985028,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Fwindows%2Fx86_64%2FHanafubuki-0.3.16-windows-x86_64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x86_64",
+          "kind": "portable-zip",
+          "filename": "Hanafubuki-0.3.16-windows-x86_64-portable.zip",
+          "size": 23113521,
+          "url": "https://www.modelscope.cn/api/v1/models/licyks/sd-webui-all-in-one/repo?Revision=master&FilePath=hanafubuki%2Freleases%2F0.3.16%2Fwindows%2Fx86_64%2FHanafubuki-0.3.16-windows-x86_64-portable.zip"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+# The checks on the Python CLI under python/, which is a separate package with its own
+# pyproject.toml and not part of the crate.
+#
+# Only a change under python/ starts this workflow: a commit to the Rust sources runs nothing
+# here, exactly as a commit to python/ runs nothing in ci.yml. The interpreter comes from
+# actions/setup-python; the tools come from uv, resolved from the `dev` group in
+# python/pyproject.toml (uv.lock is not committed, so the group's bounds are what CI is held to).
+# No check is given a path: each reads its scope from python/pyproject.toml, which `--directory`
+# makes the working directory for.
+name: Python
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "python/**"
+  pull_request:
+    paths:
+      - "python/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A newer push cancels an older run of the same ref.
+concurrency:
+  group: python-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Python ${{ matrix.python-version }} (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        # The package needs Python 3.10, which is also the version ty checks against. The oldest
+        # and a current interpreter cover the range; the proxy detection has a code path per
+        # platform, so each OS the package lists runs the tests once.
+        python-version: ["3.10", "3.12"]
+        os: [ubuntu-latest, windows-latest, macos-latest]
+        exclude:
+          - python-version: "3.12"
+            os: windows-latest
+          - python-version: "3.12"
+            os: macos-latest
+    steps:
+      - uses: actions/checkout@v7.0.1
+      # keep in step with requires-python in python/pyproject.toml
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python-version }}
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: true
+      - run: uv sync --directory python
+      - name: ruff
+        run: |
+          uv run --directory python ruff check
+          uv run --directory python ruff format --check
+      - name: ty
+        run: uv run --directory python ty check
+      - name: pytest
+        run: uv run --directory python pytest
