@@ -1,8 +1,9 @@
 # The launcher's checks on every platform it ships to.
 #
-# A change only to files no check reads (Markdown, licence files, the workflow files) runs
-# nothing here. Tags never start this workflow: a v* tag starts Release, which reuses this
-# workflow's run of the tagged commit, or calls this file as its checks when there is none.
+# A change only to files no check reads (Markdown, licence files, the workflow files, the
+# Python package under python/, which has its own workflow) runs nothing here. Tags never
+# start this workflow: a v* tag starts Release, which reuses this workflow's run of the tagged
+# commit, or calls this file as its checks when there is none.
 name: CI
 
 on:
@@ -13,12 +14,14 @@ on:
       - "LICENSE"
       - "NOTICE"
       - ".github/workflows/**"
+      - "python/**"
   pull_request:
     paths-ignore:
       - "**.md"
       - "LICENSE"
       - "NOTICE"
       - ".github/workflows/**"
+      - "python/**"
   workflow_dispatch:
   workflow_call:
 

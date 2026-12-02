@@ -2,7 +2,8 @@
 # pyproject.toml and not part of the crate.
 #
 # Only a change under python/ starts this workflow: a commit to the Rust sources runs nothing
-# here, exactly as a commit to python/ runs nothing in ci.yml. The interpreter comes from
+# here, and ci.yml's paths-ignore keeps a commit to python/ from starting the Rust checks, so
+# the two never run for each other's changes. The interpreter comes from
 # actions/setup-python; the tools come from uv, resolved from the `dev` group in
 # python/pyproject.toml (uv.lock is not committed, so the group's bounds are what CI is held to).
 # No check is given a path: each reads its scope from python/pyproject.toml, which `--directory`
